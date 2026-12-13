@@ -1,0 +1,23 @@
+# Unity
+/PocketCompany/[Ll]ibrary/
+/PocketCompany/[Tt]emp/
+/PocketCompany/[Oo]bj/
+/PocketCompany/[Bb]uild/
+/PocketCompany/[Bb]uilds/
+/PocketCompany/[Ll]ogs/
+/PocketCompany/[Uu]ser[Ss]ettings/
+/PocketCompany/[Mm]emoryCaptures/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db

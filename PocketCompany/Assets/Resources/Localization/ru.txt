@@ -1,0 +1,1500 @@
+# English<TAB>Russian. {0}, {1}... are placeholders.
+ (boost)	 (ускорение)
+ (slowed)	 (замедление)
+ Attach it to any free side in build mode.	 Пристройте её к любой свободной стороне в режиме строительства.
+ Bought once, use it in any room from build mode.	 Покупается один раз, применяйте в любой комнате в режиме строительства.
+ Hang it on any wall in build mode.	 Повесьте на любую стену в режиме строительства.
+${0} / day	${0} / день
+${0} per employee each work day. Fatigue grows {1}% slower.	${0} на сотрудника в рабочий день. Усталость растёт на {1}% медленнее.
+${0}/day	${0}/день
++{0} gold	+{0} золота
++{0} reputation. Tap OK to collect the money.	+{0} репутации. Нажмите OK, чтобы забрать деньги.
++{0} workplace{1}	Рабочие места: +{0}
++{0}% comfort	+{0}% комфорта
++{0}% energy	+{0}% энергии
++{0}% mood	+{0}% настроения
++{0}% reputation gain	+{0}% к репутации
++{0}% rest	+{0}% отдыха
++{0}% skill growth	+{0}% к росту навыков
++{0}% teamwork	+{0}% к командной работе
++{0}% work speed	+{0}% к скорости работы
+-{0}% fatigue	-{0}% усталости
+1 day of salaries	1 день зарплат
+1 employee	1 сотрудник
+1 gold = {0}	1 золото = {0}
+1 yr	1 год
+10% of work time goes to courses: -10% speed, +50% experience. Faster promotions.	10% рабочего времени уходит на курсы: -10% скорости, +50% опыта. Повышения быстрее.
+20% of work time goes to courses: -20% speed, double experience. Grades grow fast.	20% рабочего времени уходит на курсы: -20% скорости, двойной опыт. Грейды растут быстро.
+2D game	2D-игра
+3 days of salaries	3 дня зарплат
+3D game	3D-игра
+3D printer	3D-принтер
+7 days of salaries	7 дней зарплат
+A barber shop needs an online booking widget for its website.	Барбершопу нужен виджет онлайн-записи для сайта.
+A big 3D game for PC and consoles. Risky, expensive and very profitable.	Большая 3D-игра для ПК и консолей. Рискованно, дорого и очень прибыльно.
+A big TV for demos and movie nights.	Большой телевизор для демо и киновечеров.
+A big green plant. Fresh air and a calmer team.	Большое зелёное растение. Свежий воздух и спокойная команда.
+A big leafy tree. Fresh air for the whole room.	Большое лиственное дерево. Свежий воздух на всю комнату.
+A big office copier. Scans, prints and copies in seconds.	Большой офисный копир. Сканирует, печатает и копирует за секунды.
+A big table for meetings and plannings. The whole team at one table.	Большой стол для встреч и планёрок. Вся команда за одним столом.
+A bill for electricity and water comes every morning.	Счёт за свет и воду приходит каждое утро.
+A board for plans and diagrams. Teams agree faster when they can draw.	Доска для планов и схем. Команда договаривается быстрее, когда можно рисовать.
+A bright red door in a white frame. Hard to miss.	Ярко-красная дверь в белой раме. Её не пропустишь.
+A cheap breeze for hot afternoons.	Дешёвый ветерок для жарких дней.
+A classic window with a white frame. Daylight lifts the mood.	Классическое окно в белой раме. Дневной свет поднимает настроение.
+A client needs a {0} {1} in their office for {2} day{3}. The employee leaves your office and comes back rested or tired.	Клиенту нужен {0} {1} в офис на {2} дн. Сотрудник уйдёт из вашего офиса и вернётся отдохнувшим или уставшим.
+A competitor released a cheap clone. Income x0.5 for 48 h.	Конкурент выпустил дешёвый клон. Доход x0.5 на 48 ч.
+A copycat appeared	Появился клон
+A counter with a coffee machine. Developers turn coffee into code.	Стойка с кофемашиной. Разработчики превращают кофе в код.
+A cozy beanbag chair. Perfect for a quick rest or a brainstorm.	Уютное кресло-мешок. Для короткого отдыха или мозгового штурма.
+A cozy pixel game for phones and PC. Sales and in-game purchases.	Уютная пиксельная игра для телефонов и ПК. Продажи и внутриигровые покупки.
+A deep soft armchair. The best place to read docs or nap a little.	Глубокое мягкое кресло. Лучшее место почитать документацию или вздремнуть.
+A desk globe on a wooden stand. Dream about clients all over the world.	Настольный глобус на деревянной подставке. Мечтайте о клиентах по всему миру.
+A desktop app for offices that still love big screens and spreadsheets.	Десктопное приложение для офисов, которые любят большие экраны и таблицы.
+A desktop hub for plugins and tools made by other developers.	Десктопная площадка для плагинов и инструментов других разработчиков.
+A famous blogger praised it. Reputation +3.	Известный блогер похвалил продукт. Репутация +3.
+A fitness studio wants a web app with class schedules, payments and a trainer chat.	Фитнес-студия хочет веб-приложение с расписанием, оплатой и чатом с тренером.
+A full site with portfolio, team and contacts. Brings paid leads every hour.	Полноценный сайт с портфолио, командой и контактами. Приносит платные заявки каждый час.
+A green carpet. Like a lawn, but indoors.	Зелёный ковёр. Как газон, только в помещении.
+A handy tool for everyday tasks. Sold as a one-time license.	Удобный инструмент для повседневных задач. Продаётся разовой лицензией.
+A hero who does any job x{0} fast. No desk, no salary, no fatigue. Stays {1} min.	Герой, который делает любую работу в {0} раза быстрее. Без стола, зарплаты и усталости. Остаётся на {1} мин.
+A huge window with a city view. Clients and the team love it.	Огромное окно с видом на город. Клиенты и команда в восторге.
+A lamp fell over and broke into pieces.	Лампа упала и разбилась вдребезги.
+A light desk with a laptop. Cheaper than a full PC, a bit slower to work on.	Лёгкий стол с ноутбуком. Дешевле полноценного ПК, но работать чуть медленнее.
+A little bit of vacation right in the office.	Немного отпуска прямо в офисе.
+A local bakery wants a bright one-page site with a menu and an order form.	Местная пекарня хочет яркий одностраничный сайт с меню и формой заказа.
+A low chest of drawers. Office supplies always at hand.	Низкий комод. Канцелярия всегда под рукой.
+A low table for coffee and magazines. Breaks feel longer.	Низкий столик для кофе и журналов. Перерывы кажутся длиннее.
+A marketplace where other companies sell their services. Takes a fee from each deal.	Маркетплейс, где другие компании продают услуги. Берёт комиссию с каждой сделки.
+A matte black door. Perfect for a game room.	Матовая чёрная дверь. Идеально для игровой комнаты.
+A metal door with a glass panel. Open and friendly.	Металлическая дверь со стеклом. Открыто и дружелюбно.
+A mobile app for field teams: tasks, reports and photos on the go.	Мобильное приложение для выездных команд: задачи, отчёты и фото на ходу.
+A mobile client for our social network. Ads and premium accounts.	Мобильный клиент нашей соцсети. Реклама и премиум-аккаунты.
+A mobile marketplace that connects clients and contractors.	Мобильный маркетплейс, который соединяет клиентов и исполнителей.
+A one-page promo site for the studio. Cheap to build and brings a few paid leads.	Одностраничный промо-сайт студии. Дёшево сделать, приносит немного платных заявок.
+A piece of furniture broke for good.	Предмет мебели сломался навсегда.
+A place for coats and umbrellas. A small thing that feels nice.	Место для курток и зонтов. Мелочь, а приятно.
+A plain concrete floor. Garage style.	Простой бетонный пол. Стиль гаража.
+A plain steel door. Tough and cheap.	Простая стальная дверь. Прочная и дешёвая.
+A private clinic wants a portal where patients see visits and results.	Частная клиника хочет портал, где пациенты видят визиты и анализы.
+A quick audit found holes. They must be fixed first.	Быстрый аудит нашёл дыры. Сначала их нужно закрыть.
+A quick run between meetings. Fresh head, fresh ideas.	Пробежка между встречами. Свежая голова, свежие идеи.
+A racing-style chair with a tall back. Hours fly by in comfort.	Кресло в гоночном стиле с высокой спинкой. Часы летят незаметно.
+A restaurant chain needs its own delivery site with live courier tracking.	Сети ресторанов нужен свой сайт доставки с отслеживанием курьера.
+A rich red carpet. Feel like a star.	Роскошный красный ковёр. Почувствуйте себя звездой.
+A round glowing lamp. Soft light makes the office cozy.	Круглая светящаяся лампа. Мягкий свет делает офис уютным.
+A round table for small talks. No head of the table, everyone is equal.	Круглый стол для небольших бесед. Нет главы стола, все равны.
+A school network orders a portal with courses, tests and video lessons.	Сеть школ заказывает портал с курсами, тестами и видеоуроками.
+A shopping app with push offers. Earns from sales on phones.	Приложение для покупок с push-акциями. Зарабатывает на продажах с телефонов.
+A simple bench for quick breaks and chats.	Простая скамейка для коротких перерывов и болтовни.
+A simple window in a grey metal frame. Cheap and practical.	Простое окно в серой металлической раме. Дёшево и практично.
+A small add-on for a popular browser. Sold in the extension store.	Небольшое дополнение для популярного браузера. Продаётся в магазине расширений.
+A small conference wants a site where guests can sign up and pay.	Небольшая конференция хочет сайт, где гости регистрируются и платят.
+A small green friend for any desk corner.	Маленький зелёный друг для любого уголка стола.
+A soda brand wants a fun browser mini-game for its summer campaign.	Бренд газировки хочет весёлую браузерную мини-игру для летней кампании.
+A soft blue carpet. Quiet steps, quiet minds.	Мягкий синий ковёр. Тихие шаги, спокойные мысли.
+A soft round pouf. A seat for a quick chat or a coffee break.	Мягкий круглый пуф. Место для короткой беседы или кофе.
+A soft sofa for short breaks. Tired people recover faster.	Мягкий диван для коротких перерывов. Уставшие восстанавливаются быстрее.
+A solid desk with a desktop PC. The main workplace for any developer.	Надёжный стол с компьютером. Главное рабочее место любого разработчика.
+A solid door in dark wood. Looks serious and calm.	Солидная дверь из тёмного дерева. Выглядит серьёзно и спокойно.
+A tall two-door locker for bags and jackets. A tidy office feels calmer.	Высокий двухдверный шкафчик для сумок и курток. В аккуратном офисе спокойнее.
+A tall wardrobe for coats, boxes and spare chargers.	Высокий шкаф для курток, коробок и запасных зарядок.
+A warehouse asks for a simple web tool to track stock on shelves.	Склад просит простой веб-инструмент для учёта товара на полках.
+A warm wooden door with a brass handle.	Тёплая деревянная дверь с латунной ручкой.
+A web service that automates paperwork for small businesses. Paid by subscription.	Веб-сервис, который автоматизирует бумажную работу малого бизнеса. Платная подписка.
+A window in a dark modern frame. Fits neon and loft interiors.	Окно в тёмной современной раме. Подходит к неону и лофту.
+ABOUT	О СЕБЕ
+ALL	ВСЕ
+APPLIED	ПРИМЕНЕНО
+APPLIED!	ПРИМЕНЕНО!
+APPLY TO ROOM	ПРИМЕНИТЬ
+APR	АПР
+AT CLIENT	У КЛИЕНТА
+AUG	АВГ
+AWAY	УЕХАЛ
+Active: {0} game h left. Buy more to extend.	Активен: осталось {0} игр. ч. Купите ещё, чтобы продлить.
+Add a dark theme to an existing dashboard without breaking layouts.	Добавить тёмную тему в готовый дашборд, не сломав вёрстку.
+Add bonus points, levels and rewards to a retail web shop.	Добавить бонусы, уровни и награды в интернет-магазин.
+Add online multiplayer to a client's indie game.	Добавить онлайн-мультиплеер в инди-игру клиента.
+Admin panel rework	Переделка админки
+Air conditioner	Кондиционер
+All tasks are done. You are a real tycoon!	Все задания выполнены. Вы настоящий магнат!
+All time goes to work. Experience grows at the normal rate.	Всё время уходит на работу. Опыт растёт с обычной скоростью.
+Already automated the coffee machine schedule at her last job.	На прошлой работе автоматизировала даже расписание кофемашины.
+Also gets the whole office out to lunch together.	А ещё вытаскивает весь офис на общий обед.
+Always asks for the hardest task on the board.	Всегда просит самую сложную задачу на доске.
+Always ready to help teammates with a quick sketch.	Всегда готова помочь коллегам быстрым наброском.
+Ambitious	Амбициозный
+An empty room with brick walls and a concrete floor. Make it yours with wallpaper and floors from the Decor shop.	Пустая комната с кирпичными стенами и бетонным полом. Сделайте её своей с обоями и полом из магазина отделки.
+An ergonomic chair. Backs stay healthy and long days feel shorter.	Эргономичное кресло. Спина здорова, а длинный день кажется короче.
+An investor liked the prototype and sent some money.	Инвестор оценил прототип и прислал денег.
+An old client sent a thank-you gift.	Старый клиент прислал подарок в благодарность.
+An online store of our own. Earns from every sale.	Собственный интернет-магазин. Зарабатывает на каждой продаже.
+An ultrawide screen, RGB lights and a mechanical keyboard. Peak focus.	Ультраширокий экран, RGB-подсветка и механическая клавиатура. Пик концентрации.
+Angel investor	Бизнес-ангел
+Aquarium	Аквариум
+Arcade machine	Игровой автомат
+Armchair	Кресло
+Asks a lot of questions and remembers every answer.	Задаёт много вопросов и помнит каждый ответ.
+At his best when the project is fun.	Лучше всего работает, когда проект интересный.
+Attach a second room to your office.	Пристройте к офису вторую комнату.
+Automates builds and deploys so releases take minutes.	Автоматизирует сборки и выкладки, релиз занимает минуты.
+Automates deployments and cuts hosting costs.	Автоматизирует деплой и сокращает расходы на хостинг.
+Automates everything he touches.	Автоматизирует всё, к чему прикасается.
+Automates test suites and hunts flaky tests.	Автоматизирует тесты и охотится на нестабильные.
+Average team fatigue: {0}%	Средняя усталость команды: {0}%
+BAD NEWS!	ПЛОХИЕ НОВОСТИ!
+BIG BAG	МЕШОК
+BILL	СЧЁТ
+BILLS	СЧЕТА
+BILLS ({0})	СЧЕТА ({0})
+BREAK A PROJECT	СЛОМАТЬ ПРОЕКТ
+BREAK FURNITURE	СЛОМАТЬ МЕБЕЛЬ
+BURN OUT AN EMPLOYEE	ВЫЖЕЧЬ СОТРУДНИКА
+BUSY	ЗАНЯТ
+BUY  {0}	КУПИТЬ  {0}
+BUY GOLD	КУПИТЬ ЗОЛОТО
+BUY {0}	КУПИТЬ {0}
+Back in {0} h	Вернётся через {0} ч
+Backend	Бэкенд
+Backend Developer	Бэкенд-разработчик
+Backend Intern	Стажёр бэкенда
+Bakery landing page	Лендинг для пекарни
+Balanced	Обычный
+Bare concrete	Голый бетон
+Beanbag	Кресло-мешок
+Being repaired	Ремонтируется
+Bench	Скамейка
+Beta testers love it	Бета-тестеры в восторге
+Big money	Большие деньги
+Big paper and markers. Ideas look better when you draw them.	Большая бумага и маркеры. Идеи выглядят лучше, когда их рисуешь.
+Big plant	Большое растение
+Black	Чёрный
+Black and white	Чёрно-белая
+Black door	Чёрная дверь
+Blog SEO support	SEO-поддержка блога
+Blue	Синий
+Blue carpet	Синий ковёр
+Bold black and white tiles.	Смелая чёрно-белая плитка.
+Bonus feature paid	Оплаченная доп. фича
+Bonus paid! Fatigue -{0}% for everyone	Премия выплачена! Усталость -{0}% у всех
+Booking widget	Виджет записи
+Bookshelf	Книжный шкаф
+Bought! Tap + to attach the room	Куплено! Нажмите +, чтобы пристроить комнату
+Bright flowers that make everyone smile.	Яркие цветы, от которых все улыбаются.
+Bright yellow walls with a red stripe.	Ярко-жёлтые стены с красной полосой.
+Brilliant architect with zero patience for sloppy pull requests.	Блестящий архитектор, не терпит небрежных пул-реквестов.
+Brilliant when interested, slow when bored.	Блестящ, когда интересно, и медлителен, когда скучно.
+Brilliant when the problem is interesting.	Блестящ, когда задача интересная.
+Brings snacks and good mood to every meeting.	Приносит перекусы и хорошее настроение на каждую встречу.
+Brings snacks to every playtest and laughs the loudest.	Приносит перекусы на каждый плейтест и смеётся громче всех.
+Brings websites to the first page of search results.	Выводит сайты на первую страницу поиска.
+Broken arm	Перелом руки
+Broken! Needs a fix	Сломан! Нужен ремонт
+Browser add-on	Расширение браузера
+Bug in production	Баг в продакшене
+Builds clean interfaces with almost no bugs.	Делает чистые интерфейсы почти без багов.
+Builds fast, accessible interfaces and reviews code with care.	Делает быстрые и доступные интерфейсы и внимательно ревьюит код.
+Builds landing pages fast and knows modern frameworks well.	Быстро собирает лендинги и хорошо знает современные фреймворки.
+Builds levels that players want to replay.	Строит уровни, которые хочется переигрывать.
+Builds smooth, responsive interfaces that work on every phone.	Делает плавные адаптивные интерфейсы для любых телефонов.
+Builds tidy design systems with clear rules.	Строит аккуратные дизайн-системы с понятными правилами.
+Built QA processes for big mobile apps.	Выстроила процессы QA для больших мобильных приложений.
+Built payment systems for three banks before going indie.	Делал платёжные системы для трёх банков, прежде чем уйти в инди.
+Burnout wave	Волна выгорания
+Busy studio	Занятая студия
+CASH	ПАЧКА
+CHAIRS	КРЕСЛА
+CHOOSE  {0}	ВЫБРАТЬ  {0}
+CLAIM	ЗАБРАТЬ
+CLOSE	ЗАКРЫТЬ
+COINS	МОНЕТЫ
+COLOR: {0}	ЦВЕТ: {0}
+COMPANY NAME	НАЗВАНИЕ КОМПАНИИ
+COPYCAT	КЛОН
+CRM maintenance	Поддержка CRM
+Cactus	Кактус
+Calm	Спокойный
+Calm pace: -10% work speed, fatigue grows 25% slower.	Спокойный темп: -10% скорости, усталость растёт на 25% медленнее.
+Can't place it here	Сюда нельзя поставить
+Cancelled	Отменено
+Career ladder	Карьерная лестница
+Caught the flu	Подхватил грипп
+Character:	Характер:
+Cheap to hire and grows fast with a good mentor.	Дёшево нанять, быстро растёт с хорошим наставником.
+Checker tiles	Плитка в клетку
+Checks every page for broken links and slow images.	Проверяет каждую страницу на битые ссылки и медленные картинки.
+Checks everything twice before calling it done.	Проверяет всё дважды, прежде чем сказать «готово».
+Chest of drawers	Комод
+Classic garage brick. Rough, honest and free.	Классический гаражный кирпич. Грубо, честно и бесплатно.
+Clean architecture	Чистая архитектура
+Clean white	Чистый белый
+Clicks every button twice and writes the cutest bug reports in the office.	Нажимает каждую кнопку дважды и пишет самые милые баг-репорты в офисе.
+Client ghosted	Заказчик пропал
+Clients love his weekly reports.	Клиенты обожают его еженедельные отчёты.
+Clinic web portal	Портал клиники
+Coat rack	Вешалка
+Codes, designs, tests and ships at the speed of light. Needs no desk, no salary and never gets tired. Leaves when the job is done.	Пишет код, рисует, тестирует и выпускает со скоростью света. Не нужен стол и зарплата, никогда не устаёт. Уходит, когда работа сделана.
+Coffee station	Кофейная станция
+Coffee table	Журнальный столик
+Cold drinks and lunch boxes. Fewer trips outside.	Холодные напитки и ланч-боксы. Меньше походов на улицу.
+Cold water and small talk. Keeps people fresh during the day.	Холодная вода и болтовня. Помогает держаться бодрыми весь день.
+Collect keywords and plan content for a growing startup.	Собрать ключевые слова и спланировать контент для растущего стартапа.
+Colorful fish swimming slowly. Watching them calms the mind.	Разноцветные рыбки плавают медленно. Смотреть на них успокаивает.
+Company	Компания
+Company level {0}	Уровень компании {0}
+Company website	Сайт компании
+Complains a lot but always delivers.	Много жалуется, но всегда сдаёт работу.
+Completed {0} of {1}. Finish tasks to get money and XP for company levels.	Выполнено {0} из {1}. Выполняйте задания, чтобы получать деньги и XP для уровня компании.
+Computer desk	Компьютерный стол
+Concrete	Бетон
+Connect a new payment provider to an existing service.	Подключить новую платёжную систему к готовому сервису.
+Content factory	Контент-фабрика
+Cool air on hot days. Nobody wants to code in a sauna.	Прохлада в жаркие дни. Никто не хочет кодить в сауне.
+Copier	Копир
+Cozy office	Уютный офис
+Cream	Кремовый
+Cream checker tiles. Kitchen vibes.	Кремовая плитка в клетку. Атмосфера кухни.
+Cream walls with calm green panels. Very cozy.	Кремовые стены со спокойными зелёными панелями. Очень уютно.
+Creates bright illustrations and icons for any product.	Рисует яркие иллюстрации и иконки для любого продукта.
+Creates design systems that the whole team loves to use.	Создаёт дизайн-системы, которыми с удовольствием пользуется вся команда.
+Curious and careful.	Любопытный и аккуратный.
+Cuts hosting bills without slowing anything down.	Снижает счета за хостинг, ничего не замедляя.
+DEC	ДЕК
+DECOR	ОТДЕЛКА
+DESKS	СТОЛЫ
+DIFFICULTY {0}%	СЛОЖНОСТЬ {0}%
+DOORS	ДВЕРИ
+Dark theme	Тёмная тема
+Dark tiles with a glowing grid.	Тёмная плитка со светящейся сеткой.
+Dark walls with glowing lines. Feels like a data center.	Тёмные стены со светящимися линиями. Как в дата-центре.
+Dark window	Тёмное окно
+Dark wood	Тёмное дерево
+Dark wood door	Дверь из тёмного дерева
+Dark wooden boards. Elegant and serious.	Тёмные деревянные доски. Элегантно и серьёзно.
+Dark wooden panels. Looks like a CEO office.	Тёмные деревянные панели. Как кабинет директора.
+Database dropped	База данных удалена
+Day {0}, {1}:00	День {0}, {1}:00
+Deadlines and control: +15% work speed, but fatigue grows 30% faster.	Дедлайны и контроль: +15% скорости, но усталость растёт на 30% быстрее.
+Deep teal walls with tall panels. Serious and calm.	Глубокие бирюзовые стены с высокими панелями. Серьёзно и спокойно.
+Design Intern	Стажёр-дизайнер
+Design Lead	Ведущий дизайнер
+Designer	Дизайнер
+Designs APIs that are simple to use and hard to break.	Проектирует API, которые просто использовать и сложно сломать.
+Designs logos and posters with a warm, playful style.	Рисует логотипы и постеры в тёплом игривом стиле.
+Designs pixel-perfect interfaces and clean brand styles.	Рисует идеальные до пикселя интерфейсы и чистый фирменный стиль.
+Designs systems that survive Black Friday traffic.	Строит системы, которые выдерживают трафик Чёрной пятницы.
+Desktop platform	Десктопная платформа
+DevOps	DevOps
+DevOps Engineer	DevOps-инженер
+DevOps Intern	Стажёр DevOps
+DevOps Lead	Ведущий DevOps
+Discount haggling	Торг за скидку
+Does the job, but never a minute more.	Делает работу, но ни минутой больше.
+Draws friendly interfaces that users understand at first glance.	Рисует дружелюбные интерфейсы, понятные с первого взгляда.
+Draws icons and illustrations faster than anyone on the team.	Рисует иконки и иллюстрации быстрее всех в команде.
+Dream office	Офис мечты
+Dreams big and codes fast, sometimes too fast.	Мечтает о большом и кодит быстро, иногда слишком.
+Dreams of building a hit mobile game and never stops prototyping.	Мечтает сделать хитовую мобильную игру и постоянно что-то прототипирует.
+Dreams of leading a team one day.	Мечтает однажды возглавить команду.
+Dual monitor desk	Стол с двумя мониторами
+E-learning portal	Образовательный портал
+EFFECTS	ЭФФЕКТЫ
+ELIXIR OF COOL	ЭЛИКСИР КРУТОСТИ
+EMPLOYEE QUIT	СОТРУДНИК УШЁЛ
+ENERGY DRINK	ЭНЕРГЕТИК
+EXCHANGE	ОБМЕНЯТЬ
+EXCHANGE GOLD	ОБМЕН ЗОЛОТА
+EXPERIENCE	ОПЫТ
+EXPERIENCE TO {0}	ОПЫТ ДО {0}
+Eager to learn test automation.	Хочет освоить автоматизацию тестов.
+Early approval	Быстрое одобрение
+Early testers are excited and send great feedback.	Первые тестеры в восторге и шлют отличные отзывы.
+Earn $250,000 in total.	Заработайте $250 000 всего.
+Earn $5,000 in total.	Заработайте $5 000 всего.
+Earn $50,000 in total.	Заработайте $50 000 всего.
+Effects	Эффекты
+Electricity and water bill: {0}. Pay it in the inbox.	Счёт за свет и воду: {0}. Оплатите его во входящих.
+Electricity and water, day {0}	Свет и вода, день {0}
+End	Конец
+Engineering Lead	Технический лид
+Event registration site	Сайт регистрации на событие
+Every employee gets it. Pick how generous you want to be.	Получит каждый сотрудник. Выберите, насколько вы щедры.
+Every pixel has a reason in her mockups.	В её макетах у каждого пикселя есть причина.
+Every release she signs off ships without surprises.	Каждый релиз с её подписью выходит без сюрпризов.
+Everyone is sharing it. Income x3 for 24 h.	Все делятся им. Доход x3 на 24 ч.
+Everyone keeps adding 'just one more feature'.	Все добавляют «ещё одну маленькую фичу».
+Everything runs x{0} for {1} game hours.	Всё идёт в {0} раза быстрее {1} игровых часов.
+Exp {0}% to {1}	Опыт {0}% до {1}
+Expansion	Расширение
+Expects the same drive from everyone on the team.	Ждёт того же напора от всей команды.
+Experience:	Опыт:
+Explains complex SEO with simple drawings.	Объясняет сложное SEO простыми рисунками.
+FATIGUE	УСТАЛОСТЬ
+FEB	ФЕВ
+FIRE	УВОЛИТЬ
+FLOOR	ПОЛ
+FLOORS	ПОЛЫ
+FREE	БЕСПЛАТНО
+FUN	ИГРЫ
+FURNITURE	МЕБЕЛЬ
+Failed security audit	Провал аудита безопасности
+Famous	Знаменитые
+Famous studio	Знаменитая студия
+Fast games between sprints. Great for team spirit.	Быстрые партии между спринтами. Отлично для командного духа.
+Fast learner who sometimes rushes too much.	Быстро учится, но иногда слишком спешит.
+Fast when inspired, slow on Mondays.	Быстр, когда вдохновлён, медленный по понедельникам.
+Fatigue grows x{0}	Усталость растёт x{0}
+Fatigue {0}%	Усталость {0}%
+Feature creep	Фичи сверх плана
+Feature rework	Доработка функционала
+Featured in the store	На витрине магазина
+Ficus tree	Фикус
+Filing cabinet	Картотека
+Find why a dental clinic does not show up in local search results.	Выяснить, почему стоматология не показывается в локальном поиске.
+Finds bugs in places nobody thinks to look.	Находит баги там, где никто не ищет.
+Finds bugs nobody else can reproduce.	Находит баги, которые никто не может воспроизвести.
+Finds bugs where nobody thinks to look.	Находит баги там, где никто и не подумает искать.
+Finds keywords that competitors miss.	Находит ключевые слова, которые упускают конкуренты.
+Finish 20 orders.	Выполните 20 заказов.
+Finish 5 orders.	Выполните 5 заказов.
+Finish 50 orders.	Выполните 50 заказов.
+Finish an outsourcing order.	Выполните заказ на аутсорс.
+Finish your first order.	Выполните первый заказ.
+Firefighters	Пожарные
+First client	Первый клиент
+First employee	Первый сотрудник
+First profits	Первая прибыль
+First workplace	Первое рабочее место
+Fitness studio app	Приложение фитнес-студии
+Fix {0}	Ремонт: {0}
+Fixes slow pages and broken links before they hurt rankings.	Чинит медленные страницы и битые ссылки до того, как они навредят позициям.
+Flipchart	Флипчарт
+Floor lamp	Торшер
+Flowers	Цветы
+Food delivery service	Сервис доставки еды
+Food poisoning	Отравление
+Foosball table	Настольный футбол
+Found money	Найденные деньги
+Fresh from design school with a portfolio full of bright, cheerful apps.	Только что из школы дизайна, портфолио полно ярких весёлых приложений.
+Fresh out of coding school and eager to learn anything.	Только что из школы программирования, рвётся учиться всему.
+Fri	Пт
+Fridge	Холодильник
+Friendly	Дружелюбный
+Frontend	Фронтенд
+Frontend Developer	Фронтенд-разработчик
+Frontend Intern	Стажёр фронтенда
+GAME	ИГРА
+GOLD	ЗОЛОТО
+GOOD NEWS	ХОРОШИЕ НОВОСТИ
+GOOD NEWS!	ХОРОШИЕ НОВОСТИ!
+Game Dev Intern	Стажёр геймдева
+Game Dev Lead	Ведущий геймдев
+Game Developer	Разработчик игр
+Game server upkeep	Поддержка игрового сервера
+GameDev	Геймдев
+Gaming chair	Игровое кресло
+Gaming desk	Игровой стол
+Generous boss	Щедрый босс
+Get an employee promoted to the next grade.	Добейтесь повышения сотрудника до следующего грейда.
+Gets along with everyone in the team.	Ладит со всеми в команде.
+Gets bored on repetitive checks without automation.	Скучает на однообразных проверках без автоматизации.
+Gets sites to the first page of search results.	Выводит сайты на первую страницу поиска.
+Getting known	Нас узнают
+Give an old web service a fresh look and rebuild screens around it.	Освежить старый веб-сервис и пересобрать экраны вокруг него.
+Give your company a new name in the Company tab.	Дайте компании новое название во вкладке «Компания».
+Glass door	Стеклянная дверь
+Globe	Глобус
+Globe lamp	Лампа-шар
+Glowing review	Восторженный отзыв
+Gone viral!	Стал вирусным!
+Graphic Designer	Графический дизайнер
+Gray	Серый
+Gray concrete walls. Minimal and a bit industrial.	Серые бетонные стены. Минимализм и немного индустриальности.
+Great at planning sprints and solving team conflicts.	Отлично планирует спринты и решает конфликты в команде.
+Great at splitting big orders into small tasks.	Отлично разбивает большие заказы на маленькие задачи.
+Great tooling	Отличные инструменты
+Great work, short temper.	Отличная работа, вспыльчивый характер.
+Green	Зелёный
+Green carpet	Зелёный ковёр
+Grey window	Серое окно
+Growing studio	Растущая студия
+Grows organic traffic slowly but surely.	Растит органический трафик медленно, но верно.
+Grumpy	Ворчливый
+HACKED	ВЗЛОМ
+HERO	ГЕРОЙ
+HIRE ${0}	НАНЯТЬ ${0}
+Hackathon weekend	Хакатон на выходных
+Hacked!	Взломан!
+Hackers broke in and took it down. Send developers to repair it in My Projects.	Хакеры взломали и положили продукт. Отправьте разработчиков на ремонт в «Мои проекты».
+Happy client	Довольный клиент
+Happy to help teammates with anything.	Рад помочь коллегам с чем угодно.
+Has a great eye for color and typography.	Отлично чувствует цвет и типографику.
+Has ranked hundreds of sites on the first page.	Вывел в топ сотни сайтов.
+Has run infrastructure since before the cloud existed.	Держит инфраструктуру с тех времён, когда облаков ещё не было.
+Has seen every database crash there is and fixed most of them.	Видел все падения баз данных и починил большинство.
+Has shipped small games at many game jams.	Выпускал маленькие игры на многих геймджемах.
+Hates meetings and long emails.	Ненавидит встречи и длинные письма.
+Hates sloppy work and messy notes.	Терпеть не может небрежную работу и беспорядок в заметках.
+Have 10 employees.	Наберите 10 сотрудников.
+Have 3 employees.	Наберите 3 сотрудников.
+Have 3 rooms in your office.	Пусть в офисе будет 3 комнаты.
+Have 3 workplaces.	Сделайте 3 рабочих места.
+Have 5 live projects at the same time.	Держите 5 живых проектов одновременно.
+Have 6 employees.	Наберите 6 сотрудников.
+Have a Lead in the team.	Пусть в команде будет Лид.
+Have a Senior or Lead in the team.	Пусть в команде будет Сеньор или Лид.
+Hire	Найм
+Hire anyone in the Hire tab.	Наймите кого угодно во вкладке «Найм».
+Hire someone first.	Сначала наймите кого-нибудь.
+Hired guns	Наёмники
+Hit it after a bad code review. Stress goes away.	Лупите её после плохого код-ревью. Стресс уходит.
+Hosting migration	Переезд хостинга
+Huge split leaves. The most stylish plant in town.	Огромные резные листья. Самое стильное растение в городе.
+Hungry to learn real SEO.	Жаждет освоить настоящее SEO.
+IDLE	СВОБОДЕН
+IN PROGRESS	В РАБОТЕ
+IN WORK	В РАБОТЕ
+INFO	ИНФО
+INTERN	СТАЖЁР
+In development	В разработке
+In the current room	В текущей комнате
+In the zone	В потоке
+Inbox	Входящие
+Income arrives every game hour while the project is live.	Доход приходит каждый игровой час, пока проект работает.
+Intern	Стажёр
+Inventory tracker	Учёт склада
+JAN	ЯНВ
+JUL	ИЮЛ
+JUN	ИЮН
+JUNIOR	ДЖУН
+Job done	Работа сделана
+Jukebox	Музыкальный автомат
+Junior	Джун
+Keep a busy marketplace alive day and night and answer partner tickets.	Поддерживать загруженный маркетплейс днём и ночью и отвечать на тикеты партнёров.
+Keep a client's web shop running: fix bugs, update plugins, watch uptime.	Поддерживать интернет-магазин клиента: чинить баги, обновлять плагины, следить за аптаймом.
+Keep an online game's servers stable and fix gameplay bugs from players.	Держать серверы онлайн-игры стабильными и чинить баги от игроков.
+Keeps a calm head when deadlines burn and protects the team from chaos.	Сохраняет спокойствие, когда горят дедлайны, и защищает команду от хаоса.
+Keeps a clear checklist for every release.	Ведёт понятный чек-лист для каждого релиза.
+Keeps a cool head under pressure.	Сохраняет хладнокровие под давлением.
+Keeps a spreadsheet for absolutely everything.	Ведёт таблицу абсолютно для всего.
+Keeps databases fast even when traffic explodes.	Держит базы данных быстрыми, даже когда трафик взрывается.
+Keeps deadlines under control and never raises his voice.	Держит дедлайны под контролем и никогда не повышает голос.
+Keeps documents in order. Less chaos, smoother teamwork.	Держит документы в порядке. Меньше хаоса, глаже командная работа.
+Keeps every task on the board and every client happy.	Держит все задачи на доске, а всех клиентов довольными.
+Keeps servers healthy and dashboards green.	Держит серверы здоровыми, а дашборды зелёными.
+Keeps tasks clear and deadlines realistic.	Ставит понятные задачи и реалистичные сроки.
+Keeps the floor clean. A clean office is a happy office.	Держит пол в чистоте. Чистый офис — счастливый офис.
+Keeps the whole team calm under pressure.	Держит всю команду спокойной под давлением.
+Keyword strategy	Стратегия ключевых слов
+Know when orders are done and your team needs you.	Узнавайте, когда заказы готовы и команда ждёт вас.
+Known	Известные
+Knows containers and cloud services inside out.	Знает контейнеры и облачные сервисы вдоль и поперёк.
+Knows databases well for his age, but needs a push to finish tasks.	Хорошо знает базы данных для своего возраста, но его нужно подталкивать.
+Knows every search algorithm update by heart.	Знает наизусть каждое обновление поисковых алгоритмов.
+Knows how to make heavy pages load in a blink.	Умеет заставить тяжёлые страницы грузиться мгновенно.
+Knows what users need before they ask.	Знает, что нужно пользователям, ещё до того, как они попросят.
+LAMPS	ЛАМПЫ
+LANGUAGE	ЯЗЫК
+LAWSUIT	СУД
+LEARNING TIME	ВРЕМЯ НА ОБУЧЕНИЕ
+LEVEL UP  (now {0})	НОВЫЙ УРОВЕНЬ  (сейчас {0})
+LEVEL UP!	НОВЫЙ УРОВЕНЬ!
+LIVE	РАБОТАЕТ
+LIVE {0}  |  BROKEN {1}  |  IN WORK {2}	РАБОТАЮТ {0}  |  СЛОМАНЫ {1}  |  В РАБОТЕ {2}
+LIVELY OFFICE 60 S	ЖИВОЙ ОФИС 60 С
+Lamp smashed	Лампа разбилась
+Landing page	Лендинг
+Laptop desk	Стол с ноутбуком
+Laptop died	Умер ноутбук
+Large	Большой
+Launch day	День запуска
+Launched three startups and sold two of them.	Запустил три стартапа и продал два из них.
+Lawsuit	Суд
+Lazy	Ленивый
+Lead	Лид
+Lead Backend Engineer	Ведущий бэкенд-инженер
+Learns a new framework every month and builds side projects on weekends.	Каждый месяц учит новый фреймворк, а по выходным пилит свои проекты.
+Led design teams for famous brands.	Руководила дизайн-командами известных брендов.
+Light blue walls with a white stripe. Fresh like morning.	Голубые стены с белой полосой. Свежо, как утро.
+Light wood	Светлое дерево
+Light wooden boards. Bright and calm.	Светлые деревянные доски. Светло и спокойно.
+Lights on	Свет горит
+Live for {0} d	Работает {0} дн.
+Local	Местные
+Local SEO audit	Локальный SEO-аудит
+Locker	Шкафчик
+Long hours on the project start to hurt.	Долгие часы на проекте начинают сказываться.
+Lost backups	Пропали бэкапы
+Loves Linux, hates bloat.	Любит Linux, ненавидит раздутый софт.
+Loves animations and makes every button feel alive.	Любит анимации, с ним каждая кнопка оживает.
+Loves clean APIs and strong coffee.	Любит чистые API и крепкий кофе.
+Loves containers and dashboards.	Любит контейнеры и дашборды.
+Loves pastel colors.	Любит пастельные цвета.
+Loves queues, caches and anything that makes systems faster.	Любит очереди, кэши и всё, что ускоряет системы.
+Loyalty program	Программа лояльности
+MAR	МАР
+MAY	МАЙ
+MIDDLE	МИДЛ
+Made three small games at game jams.	Сделал три маленькие игры на геймджемах.
+Make a slow corporate site load fast to climb in search.	Ускорить медленный корпоративный сайт, чтобы он поднялся в поиске.
+Make it yours	Сделайте своей
+Makes characters move and feel great to control.	Оживляет персонажей, ими приятно управлять.
+Makes game levels that players never forget.	Делает игровые уровни, которые игроки не забывают.
+Makes meetings short and useful.	Делает встречи короткими и полезными.
+Makes rookie mistakes but fixes them quickly.	Ошибается как новичок, но быстро исправляет.
+Makes sure meetings are short and tasks are clear.	Следит, чтобы встречи были короткими, а задачи понятными.
+Manager	Менеджер
+Marketplace 24/7 support	Поддержка маркетплейса 24/7
+Massage chair	Массажное кресло
+Max grade	Максимальный грейд
+Medium	Средний
+Meeting table	Стол для переговоров
+Mentors juniors patiently and sleeps well during releases.	Терпеливо учит джунов и спокойно спит во время релизов.
+Merge conflict hell	Ад merge-конфликтов
+Metal door	Металлическая дверь
+Metal plates	Металлические пластины
+Middle	Мидл
+Mint	Мятный
+Mint green walls. Calm and fresh.	Мятно-зелёные стены. Спокойно и свежо.
+Mobile app hotfixes	Срочные исправления приложения
+Mobile platform	Мобильная платформа
+Mobile shop	Мобильный магазин
+Mockups are ready	Макеты готовы
+Mon	Пн
+Monstera	Монстера
+More tasks unlock as you finish these.	Новые задания откроются, когда выполните эти.
+Move a client's site to a new host without downtime.	Перенести сайт клиента на новый хостинг без простоя.
+Multiplayer mode	Мультиплеер
+Music	Музыка
+My projects	Мои проекты
+NEW  {0}	НОВЫЕ  {0}
+NEWS	НОВОСТИ
+NO ADS	БЕЗ РЕКЛАМЫ
+NO FREE WORKPLACE	НЕТ МЕСТА
+NO GOLD	НЕТ ЗОЛОТА
+NO INCOME	НЕТ ДОХОДА
+NO STAFF	НЕТ ЛЮДЕЙ
+NONE	НЕТ
+NOT ENOUGH $	МАЛО $
+NOTIFICATIONS	УВЕДОМЛЕНИЯ
+NOV	НОЯ
+Needs a clear deadline to start working.	Чтобы начать работать, нужен чёткий дедлайн.
+Needs almost no care. Perfect for busy developers.	Почти не требует ухода. Идеально для занятых разработчиков.
+Neon purple	Неоновый фиолетовый
+Neon tiles	Неоновая плитка
+Never panics, even on release day.	Никогда не паникует, даже в день релиза.
+New candidates and orders are in. Check Hire and Work.	Пришли новые кандидаты и заказы. Загляните в «Найм» и «Работу».
+New checkout flow	Новое оформление заказа
+New orders every day at {0}:00.	Новые заказы каждый день в {0}:00.
+Next bill about {0}	Следующий счёт около {0}
+Night crunch	Ночной кранч
+No bills yet. The first one comes tomorrow morning.	Счетов пока нет. Первый придёт завтра утром.
+No candidates match.	Подходящих кандидатов нет.
+No doors or windows in storage. Buy them in the Shop.	На складе нет дверей и окон. Купите их в магазине.
+No employees yet. Hire someone in the Hire tab.	Сотрудников пока нет. Наймите кого-нибудь во вкладке «Найм».
+No free snacks. Saves money, but nothing softens long days.	Без бесплатных перекусов. Экономия, но ничто не скрашивает долгие дни.
+No free space in this room	В этой комнате нет свободного места
+No free wall space in this room	На стенах этой комнаты нет места
+No messages yet.	Сообщений пока нет.
+No orders right now. Clients will call soon.	Заказов сейчас нет. Клиенты скоро позвонят.
+No place for this room	Для этой комнаты нет места
+No projects yet.	Проектов пока нет.
+Nobody watered the plant. It is gone.	Растение никто не поливал. Оно погибло.
+None	Нет
+Normal pace. No bonus and no penalty.	Обычный темп. Без бонусов и штрафов.
+Not enough money	Не хватает денег
+Not enough space to rotate	Не хватает места для поворота
+Not owned	Не куплено
+Nothing gets past his checklists, and he never panics.	Мимо его чек-листов ничего не проходит, и он никогда не паникует.
+OCT	ОКТ
+OFF	ВЫКЛ
+OFFICE CLOSED	ОФИС ЗАКРЫТ
+OK	OK
+ON	ВКЛ
+ORDER COMPLETE!	ЗАКАЗ ВЫПОЛНЕН!
+ORDER: BAD	ЗАКАЗ: ПЛОХО
+ORDER: GOOD	ЗАКАЗ: ХОРОШО
+ORDERS	ЗАКАЗЫ
+OTHER	ДРУГОЕ
+Oak	Дуб
+Oak parquet	Дубовый паркет
+Office chair	Офисное кресло
+Office complex	Офисный комплекс
+Office/Rooms/{0}	Office/Rooms/{0}
+Office/Rooms/{0}_cutaway	Office/Rooms/{0}_cutaway
+Office/Walls/{0}_back	Office/Walls/{0}_back
+Old songs, new code. Music makes the day go faster.	Старые песни, новый код. С музыкой день проходит быстрее.
+On duty. {0}. Buy more to extend.	На смене. {0}. Купите ещё, чтобы продлить.
+One purchase turns off all ads forever.	Одна покупка навсегда отключает всю рекламу.
+One-off development	Разовая разработка
+Online shop upkeep	Поддержка интернет-магазина
+Opens {0} {1}:00\nin {2} h	Открытие {0} {1}:00\nчерез {2} ч
+Operating system	Операционная система
+Optimize articles and tags of a travel blog every week.	Каждую неделю оптимизировать статьи и теги блога о путешествиях.
+Optimizes games to run smoothly on old phones.	Оптимизирует игры, чтобы они летали на старых телефонах.
+Orange	Оранжевый
+Order done: {0}. +{1}, +{2} reputation.	Заказ выполнен: {0}. +{1}, +{2} репутации.
+Order machine	Машина заказов
+Other rooms would be cut off	Другие комнаты окажутся отрезаны
+Our own operating system. Huge effort, but licenses pay off for years.	Своя операционная система. Огромный труд, но лицензии окупаются годами.
+Our own social network. Earns from ads and premium accounts.	Своя социальная сеть. Зарабатывает на рекламе и премиум-аккаунтах.
+Outsourcing	Аутсорсинг
+Own product	Свой продукт
+Own products earn money every game hour.	Свои продукты приносят деньги каждый игровой час.
+Owned	Куплено
+Owned: {0}, in storage: {1}	Куплено: {0}, на складе: {1}
+PAID	ОПЛАЧЕН
+PAY	ПЛАТИТЬ
+PAY ALL  {0}	ОПЛАТИТЬ  {0}
+PAY BONUS	ПРЕМИЯ
+PAY {0}	ПЛАТИТЬ {0}
+PAYROLL	ФОНД ЗАРПЛАТ
+PIZZA PARTY	ПИЦЦА
+PLANTS	РАСТЕНИЯ
+POUFS	ПУФЫ
+POWER IS OFF	СВЕТ ОТКЛЮЧЁН
+PREMIUM	ПРЕМИУМ
+PROJECT RELEASED!	ПРОЕКТ ВЫПУЩЕН!
+PROJECT: BAD	ПРОЕКТ: ПЛОХО
+PROJECT: GOOD	ПРОЕКТ: ХОРОШО
+PROJECTS	ПРОЕКТЫ
+PROMOTE AN EMPLOYEE	ПОВЫСИТЬ СОТРУДНИКА
+PROMOTION!	ПОВЫШЕНИЕ!
+PURCHASED!	КУПЛЕНО!
+Pair programming	Парное программирование
+Palm	Пальма
+Panoramic window	Панорамное окно
+Patch a client's services after a security alert and test that nothing broke.	Залатать сервисы клиента после тревоги безопасности и проверить, что ничего не сломалось.
+Patient with flaky tests and kind in bug reports.	Терпелив к нестабильным тестам и добр в баг-репортах.
+Paused, needs 	Пауза, нужен: 
+Pay an electricity and water bill in the inbox.	Оплатите счёт за свет и воду во входящих.
+Pay your team a bonus in the Team tab.	Выплатите команде премию во вкладке «Команда».
+Payments are not connected yet.	Платежи пока не подключены.
+Payments integration	Интеграция платежей
+Perfect spec	Идеальное ТЗ
+Perfectionist	Перфекционист
+Ping pong table	Стол для пинг-понга
+Pink	Розовый
+Pizza party	Пицца-вечеринка
+Place 10 items that are not desks or chairs.	Поставьте 10 предметов, кроме столов и кресел.
+Place 3 items that are not desks or chairs: plants, sofas, coffee...	Поставьте 3 предмета, кроме столов и кресел: растения, диваны, кофе...
+Plans sprints that the team can actually finish.	Планирует спринты, которые команда реально успевает.
+Plant died	Растение засохло
+Plays every game and app she can find and loves breaking them.	Играет во все игры и приложения, какие найдёт, и обожает их ломать.
+Plays every game the team makes and gives honest feedback.	Играет во все игры команды и даёт честную обратную связь.
+Polishes every detail, sometimes a bit too long.	Шлифует каждую деталь, иногда чуть дольше нужного.
+Polishes every detail, sometimes too long.	Шлифует каждую деталь, иногда слишком долго.
+Portfolio	Портфолио
+Pouf	Пуф
+Prefers quiet nights and calm, planned releases.	Предпочитает тихие ночи и спокойные запланированные релизы.
+Prepare a new product's site for launch: pages, speed and search rankings.	Подготовить сайт нового продукта к запуску: страницы, скорость и позиции в поиске.
+Printer	Принтер
+Prints contracts, specs and memes. Saves a little time every day.	Печатает договоры, ТЗ и мемы. Экономит немного времени каждый день.
+Prints prototypes and little toys for the team.	Печатает прототипы и игрушки для команды.
+Process automation desktop app	Десктоп-приложение для автоматизации
+Process automation mobile app	Мобильное приложение для автоматизации
+Process automation web app	Веб-приложение для автоматизации
+Product Designer	Продуктовый дизайнер
+Product Manager	Продакт-менеджер
+Product company	Продуктовая компания
+Product launch campaign	Кампания запуска продукта
+Production incidents somehow never happen on his services.	Инциденты в проде на его сервисах почему-то никогда не случаются.
+Progress saves by itself every few seconds and when you leave the game.	Прогресс сохраняется сам каждые несколько секунд и при выходе из игры.
+Progress {0}%	Прогресс {0}%
+Project Intern	Стажёр-менеджер
+Project Manager	Менеджер проектов
+Project income	Доход проектов
+Project released: {0}. Earns {1} per hour.	Проект выпущен: {0}. Приносит {1} в час.
+Promo mini-game	Промо-мини-игра
+Prototypes fun game mechanics in a single evening.	За вечер прототипирует весёлые игровые механики.
+Punching bag	Боксёрская груша
+Purple	Фиолетовый
+Purple walls with a neon green stripe. Gamers approve.	Фиолетовые стены с неоново-зелёной полосой. Геймеры одобряют.
+Push notifications	Push-уведомления
+Put a desk and a chair next to each other in the office.	Поставьте в офисе стол и кресло рядом друг с другом.
+QA	QA
+QA Engineer	QA-инженер
+QA Intern	Стажёр QA
+QA Tester	Тестировщик
+Quiet, efficient and a bit slow to reply on chat.	Тихий, эффективный и немного медленно отвечает в чате.
+RANDOM EVENT	СЛУЧ. СОБЫТИЕ
+REMOVED	ОТКЛЮЧЕНА
+REP {0}	РЕП {0}
+REPAIR	ПОЧИНИТЬ
+RESET ALL PROGRESS	СБРОС ПРОГРЕССА
+REVIEW	ОТЗЫВ
+ROOMS	КОМНАТЫ
+Raise a web shop's product pages in search results.	Поднять страницы товаров интернет-магазина в поиске.
+Raise one employee by a grade right now.	Сразу поднимает одного сотрудника на грейд.
+Reach company level 10.	Достигните 10 уровня компании.
+Reach company level 3.	Достигните 3 уровня компании.
+Reach company level 5.	Достигните 5 уровня компании.
+Ready-made solution	Готовое решение
+Real company	Настоящая компания
+Rebuild a clumsy admin panel so managers can work in half the clicks.	Переделать неудобную админку, чтобы менеджерам хватало вдвое меньше кликов.
+Rebuild a web shop's catalog structure so search engines love it.	Перестроить каталог интернет-магазина так, чтобы его полюбили поисковики.
+Red	Красный
+Red brick	Красный кирпич
+Red carpet	Красный ковёр
+Red door	Красная дверь
+Redesign and rebuild	Редизайн и пересборка
+Regular clients	Постоянные клиенты
+Relaxed	Спокойный
+Release 3 projects.	Выпустите 3 проекта.
+Release your first project.	Выпустите первый проект.
+Remove ads	Отключить рекламу
+Repair a broken project.	Почините сломанный проект.
+Reproduces even the strangest bugs step by step.	Воспроизводит даже самые странные баги шаг за шагом.
+Reputation {0}	Репутация {0}
+Requirements changed	Требования изменились
+Reset erases money, team, office, projects and everything else, and starts from day 1. Sound settings stay.	Сброс стирает деньги, команду, офис, проекты и всё остальное и начинает с первого дня. Настройки звука останутся.
+Reset one employee's fatigue to zero.	Обнуляет усталость одного сотрудника.
+Respected	Уважаемые
+Retro games for breaks. Nothing lifts the mood like a high score.	Ретро-игры для перерывов. Ничто так не поднимает настроение, как рекорд.
+Reusable component	Готовый компонент
+Reward {0}{1}	Награда {0}{1}
+Reward: 	Награда: 
+Rework the checkout of a web shop so buyers finish orders faster.	Переделать оформление заказа в интернет-магазине, чтобы покупатели завершали покупку быстрее.
+Rewrites slow queries in his head while everyone else is still reading the logs.	Переписывает медленные запросы в уме, пока остальные ещё читают логи.
+Riveted metal plates. Server room style.	Металлические пластины на заклёпках. Стиль серверной.
+Room	Комната
+Room stored, its items went to storage	Комната убрана, её вещи на складе
+Room to grow	Есть куда расти
+Round table	Круглый стол
+Runs his own blog about games and knows how to make it rank.	Ведёт свой блог об играх и знает, как вывести его в топ.
+SAVE	ОК
+SEND A BILL  (unpaid {0})	ПРИСЛАТЬ СЧЁТ  (не оплачено {0})
+SENIOR	СЕНЬОР
+SEO	SEO
+SEO Analyst	SEO-аналитик
+SEO Intern	Стажёр SEO
+SEO Specialist	SEO-специалист
+SEO support	SEO-поддержка
+SEP	СЕН
+SICK	БОЛЕН
+SICK (3 H)	БОЛЕЗНЬ 3 Ч
+SKIP  {0}	ДАЛЬШЕ  {0}
+SKIP TO NIGHT  (now {0}:{1})	ПРОМОТАТЬ К НОЧИ  (сейчас {0}:{1})
+SNACKS AND COFFEE	ЕДА И КОФЕ
+SOFAS	ДИВАНЫ
+SOUND	ЗВУК
+STANDARD	СТАНДАРТ
+START	НАЧАТЬ
+STORAGE	ХРАНЕНИЕ
+STORE FEATURE	ВИТРИНА
+SUPER EMPLOYEE	СУПЕР-СОТРУДНИК
+SUPER ITEMS	СУПЕР-ТОВАРЫ
+SURE?	ТОЧНО?
+Sage panels	Шалфейные панели
+Salary	Зарплата
+Salary:	Зарплата:
+Sat	Сб
+Scope creep	Раздутый объём
+Search upgrade	Улучшение поиска
+Seasoned pro	Опытный профи
+Second-year student who builds tiny games in the browser at night.	Студент второго курса, по ночам делает маленькие браузерные игры.
+Security patch rollout	Выкатка патча безопасности
+Sees the market clearly and picks profitable projects.	Ясно видит рынок и выбирает прибыльные проекты.
+Self-taught coder who built his first website at twelve.	Программист-самоучка, сделал первый сайт в двенадцать лет.
+Senior	Сеньор
+Senior Backend Developer	Старший бэкенд-разработчик
+Senior Designer	Старший дизайнер
+Senior DevOps Engineer	Старший DevOps-инженер
+Senior Frontend Developer	Старший фронтенд-разработчик
+Senior Game Developer	Старший разработчик игр
+Senior Product Manager	Старший продакт-менеджер
+Senior SEO Specialist	Старший SEO-специалист
+Server bill shock	Шок от счёта за серверы
+Server dark	Тёмная серверная
+Server monitoring	Мониторинг серверов
+Server rack	Серверная стойка
+Servers stay up for months, but he hates manual work and pointless meetings.	Серверы работают месяцами, но он ненавидит ручную работу и бессмысленные встречи.
+Servers stay up when she is on call.	Когда она на дежурстве, серверы не падают.
+Set up a steady flow of articles and visuals that bring search traffic.	Наладить постоянный поток статей и картинок, приносящих поисковый трафик.
+Sets bold goals and pushes the team to reach them.	Ставит смелые цели и ведёт к ним команду.
+Sets up monitoring that wakes nobody up for nothing.	Настраивает мониторинг, который никого не будит зря.
+Settings	Настройки
+Shelves full of tech books. Juniors grow faster with a good library.	Полки с техническими книгами. С хорошей библиотекой джуны растут быстрее.
+Shiny awards for every shipped release. Pride in every glance.	Блестящие награды за каждый релиз. Гордость с каждым взглядом.
+Shipped five indie games and one viral hit.	Выпустил пять инди-игр и один вирусный хит.
+Shipped products at two big tech companies.	Выпускал продукты в двух крупных IT-компаниях.
+Shop	Магазин
+Shop SEO boost	SEO-буст магазина
+Shop relaunch for search	Перезапуск магазина для поиска
+Shop/Decor/{0}_card	Shop/Decor/{0}_card
+Shop/Furniture/{0}	Shop/Furniture/{0}
+Shop/Furniture/{0}_card	Shop/Furniture/{0}_card
+Shop/Rooms/{0}	Shop/Rooms/{0}
+Shop/Walls/{0}_card	Shop/Walls/{0}_card
+Short temper with juniors and hates meetings.	Вспыльчив с джунами и ненавидит встречи.
+Shown in the top bar of your office.	Показывается в верхней панели офиса.
+Sick:	Болен:
+Signing fee:	За найм:
+Simple white walls. The room looks bigger and brighter.	Простые белые стены. Комната кажется больше и светлее.
+Site speed for SEO	Скорость сайта для SEO
+Size {0}x{1}	Размер {0}x{1}
+Sky blue	Небесно-голубой
+Small	Маленький
+Small details matter to her, and her reviews make everyone better.	Для неё важны мелочи, и её ревью делают лучше всех.
+Small plant	Маленькое растение
+Small team	Маленькая команда
+Snacks and soda at any hour. A happy team is a productive team.	Перекусы и газировка в любое время. Счастливая команда — продуктивная команда.
+Social network	Социальная сеть
+Social network mobile app	Мобильное приложение соцсети
+Sofa	Диван
+Soft pink	Нежно-розовый
+Soft pink walls with light panels.	Нежно-розовые стены со светлыми панелями.
+Someone	Кто-то
+Someone found an envelope of cash behind the server rack.	Кто-то нашёл конверт с деньгами за серверной стойкой.
+Someone ordered pizza for everybody. Team fatigue -10%.	Кто-то заказал пиццу на всех. Усталость команды -10%.
+Someone sued over the name and logo. The court fine is {0}.	Кто-то подал в суд из-за названия и логотипа. Штраф суда {0}.
+Someone tore the sofa apart. It went to the dump.	Кто-то разорвал диван. Его выбросили.
+Something broke	Что-то сломалось
+Spaghetti code	Спагетти-код
+Speaks quietly and solves problems the same way.	Говорит тихо и так же решает проблемы.
+Speaks rarely, but everyone listens.	Говорит редко, но все слушают.
+Speaks with clients easily and explains SEO without boring anyone.	Легко общается с клиентами и объясняет SEO без скуки.
+Speed {0}% for {1} h	Скорость {0}% на {1} ч
+Spend gold on power-ups for your team.	Тратьте золото на бонусы для команды.
+Spin the rods and shout GOAL. The best way to settle arguments.	Крутите ручки и кричите «ГОЛ!». Лучший способ решить спор.
+Standing desk	Стол для работы стоя
+Standing fan	Напольный вентилятор
+Start	Начало
+Start one in Work > Projects.	Начните его в «Работа > Проекты».
+Start your own project in Work > Projects.	Начните свой проект в «Работа > Проекты».
+Starter	Стартовый
+Steel	Сталь
+Still learns architecture and sometimes skips tests.	Ещё учит архитектуру и иногда пропускает тесты.
+Storage is empty. Buy furniture in the Shop.	Склад пуст. Купите мебель в магазине.
+Strict	Строгий
+Sun	Вс
+Sunny stripe	Солнечная полоса
+Sunny yellow walls with wooden panels below.	Солнечно-жёлтые стены с деревянными панелями снизу.
+Superhero	Супергерой
+Support an old CRM: answer tickets and patch broken reports.	Поддерживать старую CRM: отвечать на тикеты и чинить сломанные отчёты.
+TAKE	ВЗЯТЬ
+TAP AGAIN TO ERASE EVERYTHING	ЕЩЁ РАЗ — СТЕРЕТЬ ВСЁ
+TEAM ({0})	КОМАНДА ({0})
+TEAM BONUS	ПРЕМИЯ КОМАНДЕ
+TEAM MOOD	НАСТРОЕНИЕ КОМАНДЫ
+TEST	ТЕСТ
+TEST EVENTS	ТЕСТ СОБЫТИЙ
+TIME BOOSTER	УСКОРИТЕЛЬ
+TO	В
+TV stand	Тумба под ТВ
+Take an order or start a project first, release a project for live events. For the lively office close settings and watch the team.	Сначала возьмите заказ или начните проект, для событий готовых продуктов выпустите проект. Для живого офиса закройте настройки и смотрите на команду.
+Take any order in Work > Orders.	Возьмите любой заказ в «Работа > Заказы».
+Talented game developer with a few indie titles.	Талантливый разработчик игр с парой инди-тайтлов.
+Talks to clients calmly even when things go wrong.	Спокойно говорит с клиентами, даже когда всё идёт не так.
+Talks to users and turns their pain into better screens.	Говорит с пользователями и превращает их боль в лучшие экраны.
+Tap + to attach the room	Нажмите +, чтобы пристроить комнату
+Tap + to move the room	Нажмите +, чтобы перенести комнату
+Tap again to buy for {0}	Нажмите ещё раз, чтобы купить за {0}
+Task done: {0}. Reward {1} and {2} XP.	Задание выполнено: {0}. Награда {1} и {2} XP.
+Tasks	Задания
+Teal	Бирюзовый
+Teal panels	Бирюзовые панели
+Team	Команда
+Team fatigue {0}%	Усталость команды {0}%
+Tech lead	Техлид
+Tech meetup	Техмитап
+Technical support	Техподдержка
+Ten minutes in it and the back pain is gone. Pure relax.	Десять минут в нём, и спина больше не болит. Чистое расслабление.
+Tests apps on every device in the office.	Тестирует приложения на каждом устройстве в офисе.
+Tests with music in her headphones and a smile.	Тестирует с музыкой в наушниках и улыбкой.
+Thank you! Ads are turned off for good.	Спасибо! Реклама отключена навсегда.
+Thank-you gift	Подарок в благодарность
+The chosen framework does not fit. Part of the code is rewritten.	Выбранный фреймворк не подходит. Часть кода переписывают.
+The client approved the design on the first try.	Клиент одобрил дизайн с первого раза.
+The client changed the requirements in the middle of work.	Клиент поменял требования посреди работы.
+The client found a cheaper offer and asks for a discount.	Клиент нашёл предложение дешевле и просит скидку.
+The client liked the work and paid for a small extra feature.	Клиенту понравилась работа, он оплатил маленькую доп. фичу.
+The client loved the demo and added a tip.	Клиент в восторге от демо и добавил чаевые.
+The client sent a clear and complete spec. No guessing needed.	Клиент прислал понятное и полное ТЗ. Гадать не придётся.
+The client stopped answering questions. The team is stuck waiting.	Клиент перестал отвечать на вопросы. Команда застряла в ожидании.
+The client wants a few more pages. Some work starts over.	Клиент хочет ещё несколько страниц. Часть работы начинается заново.
+The client's app crashes on new phones. Find and fix the issues.	Приложение клиента падает на новых телефонах. Найдите и исправьте проблемы.
+The client's catalog search is slow and dumb. Make it fast and smart.	Поиск по каталогу клиента медленный и глупый. Сделайте его быстрым и умным.
+The deadline is close. The team stayed late.	Дедлайн близко. Команда осталась допоздна.
+The designer finished all screens ahead of time.	Дизайнер закончил все экраны раньше срока.
+The main room stays in place	Главная комната остаётся на месте
+The power is back on. The team can work again.	Свет снова есть. Команда может работать.
+The power is cut! {0} bills are unpaid. The team stays home until you pay.	Свет отключили! Не оплачено счетов: {0}. Команда сидит дома, пока вы не заплатите.
+The product is down and earns nothing until the team fixes it.	Продукт лежит и ничего не приносит, пока команда его не починит.
+The store put it on the front page. Income x2 for 48 h.	Магазин вынес его на главную. Доход x2 на 48 ч.
+The team built a big chunk in one wild session.	Команда сделала большой кусок за одну безумную сессию.
+The team rested on a day off. Fatigue -{0}%	Команда отдохнула в выходной. Усталость -{0}%
+The team trusts him to keep clients happy.	Команда доверяет ему заботу о клиентах.
+The team went to a meetup and learned a lot. Experience +6 for everyone.	Команда сходила на митап и многому научилась. Опыт +6 всем.
+Thu	Чт
+Time booster on: everything runs x{0} for {1} game hours.	Ускоритель включён: всё идёт в {0} раза быстрее {1} игровых часов.
+Time left {0}:{1}	Осталось {0}:{1}
+Torn sofa	Порванный диван
+Tracks every metric and explains them simply.	Следит за каждой метрикой и просто её объясняет.
+Trash bin	Мусорное ведро
+Treadmill	Беговая дорожка
+Tricky bug solved	Сложный баг побеждён
+Trophy cabinet	Шкаф с наградами
+Tue	Вт
+Turned two startups into profitable products.	Превратил два стартапа в прибыльные продукты.
+Turns analytics into simple, useful reports.	Превращает аналитику в простые полезные отчёты.
+Turns design mockups into pixel-perfect pages.	Превращает макеты в страницы, точные до пикселя.
+Turns messy traffic data into clear charts and rarely misses a keyword.	Превращает хаотичные данные трафика в понятные графики и редко упускает ключевые слова.
+Two monitors, twice the code on screen. Fewer tabs, faster work.	Два монитора — вдвое больше кода на экране. Меньше вкладок, быстрее работа.
+Tycoon	Магнат
+UI Designer	UI-дизайнер
+USE  {0}	ДАТЬ  {0}
+Unknown	Неизвестные
+Unpaid: {0} of {1}	Не оплачено: {0} из {1}
+Untangles legacy code without breaking anything.	Распутывает легаси-код, ничего не ломая.
+Utility software	Утилита
+VIRAL	ВИРУСНОСТЬ
+Vending machine	Торговый автомат
+WALL	СТЕНА
+WALLPAPER	ОБОИ
+WALLS	СТЕНЫ
+WARNING	ВНИМАНИЕ
+WHO GETS THE ELIXIR?	КОМУ ДАТЬ ЭЛИКСИР?
+WHO GETS THE ENERGY DRINK?	КОМУ ДАТЬ ЭНЕРГЕТИК?
+WORK DAYS	РАБОЧИЕ ДНИ
+WORK HOURS	РАБОЧИЕ ЧАСЫ
+WORK STYLE	СТИЛЬ РАБОТЫ
+WORKING: {0}	РАБОТАЕТ: {0}
+Walnut	Орех
+Wants her designs to win an award one day.	Мечтает, что однажды её дизайн получит награду.
+Wants to become the go-to React expert.	Хочет стать главным экспертом по React.
+Wants to grow fast and take on bigger tasks.	Хочет быстро расти и брать задачи побольше.
+Wants to grow into a senior role within two years.	Хочет вырасти до сеньора за два года.
+Wants to lead a frontend team soon.	Хочет скоро возглавить фронтенд-команду.
+Wardrobe	Шкаф
+Warm light for late evenings. Eyes get less tired.	Тёплый свет для поздних вечеров. Глаза меньше устают.
+Warm oak parquet. A classic office floor.	Тёплый дубовый паркет. Классический офисный пол.
+Warm panels	Тёплые панели
+Watch the client's servers, react to alerts and keep backups fresh.	Следить за серверами клиента, реагировать на тревоги и обновлять бэкапы.
+Water cooler	Кулер
+Web platform	Веб-платформа
+Web shop	Интернет-магазин
+Wed	Ср
+White	Белый
+White window	Белое окно
+Whiteboard	Маркерная доска
+Will redo a button ten times until it feels right.	Переделает кнопку десять раз, пока не станет как надо.
+Wood	Дерево
+Wooden door	Деревянная дверь
+Work	Работа
+Work speed x{0}, experience x{1}	Скорость работы x{0}, опыт x{1}
+Work speed:	Скорость работы:
+Work standing up, sit down when tired. Keeps energy high all day.	Работайте стоя, садитесь, когда устали. Энергия весь день.
+Works best late at night with lo-fi music.	Лучше всего работает поздно ночью под lo-fi.
+Works best right before a deadline.	Лучше всего работает прямо перед дедлайном.
+Works on game physics and tools.	Занимается игровой физикой и инструментами.
+Works slower, but her designs rarely need fixes.	Работает медленнее, но её дизайн редко нужно править.
+Writes automated tests that run every night.	Пишет автотесты, которые запускаются каждую ночь.
+Writes beautiful animations when he is in the mood.	Пишет красивые анимации, когда в настроении.
+Writes boring code on purpose: simple, readable and fast.	Пишет скучный код нарочно: простой, читаемый и быстрый.
+Writes clean components that the whole team can reuse.	Пишет чистые компоненты, которые вся команда переиспользует.
+Writes clear reports with steps and screenshots.	Пишет понятные отчёты с шагами и скриншотами.
+Writes content plans that bring steady traffic.	Пишет контент-планы, которые дают стабильный трафик.
+Writes documentation nobody asked for, and everybody later thanks him for it.	Пишет документацию, которую никто не просил, а потом все благодарят.
+Writes reliable services with tests for every edge case.	Пишет надёжные сервисы с тестами на каждый крайний случай.
+Writes scripts so he never has to do the same thing twice.	Пишет скрипты, чтобы никогда не делать одно и то же дважды.
+Writes solid, well-tested code that rarely breaks.	Пишет надёжный, хорошо протестированный код, который редко ломается.
+Writes tidy test plans and never lets a broken build ship.	Пишет аккуратные тест-планы и не выпускает сломанную сборку.
+Wrong branch	Не та ветка
+Wrong framework	Не тот фреймворк
+Wrote code before the internet was cool.	Писал код ещё до того, как интернет стал крутым.
+Yellow	Жёлтый
+Your company grows! Tap OK to collect the reward.	Ваша компания растёт! Нажмите OK, чтобы забрать награду.
+Your own servers for builds and tests. Projects ship faster.	Свои серверы для сборок и тестов. Проекты выходят быстрее.
+a bad burrito	неудачного буррито
+a broken arm	перелома руки
+settings.adsRemoved	settings.adsRemoved
+settings.effectsVolume	settings.effectsVolume
+settings.musicVolume	settings.musicVolume
+settings.pushNotifications	settings.pushNotifications
+the flu	гриппа
+x{0} TIME  {1} h	x{0} ВРЕМЯ  {1} ч
+{0} -> {1}. Salary ${2} -> ${3} per day.	{0} -> {1}. Зарплата ${2} -> ${3} в день.
+{0} / day	{0} / день
+{0} / hour	{0} / час
+{0} GOLD	{0} ЗОЛОТА
+{0} Lost: {1}.	{0} Потеряно: {1}.
+{0} XP	{0} XP
+{0} applied	{0}: применено
+{0} attached	{0}: пристроена
+{0} burned out and is leaving the company. Pay bonuses to keep the team fresh.	{0} выгорел(а) и уходит из компании. Платите премии, чтобы команда не уставала.
+{0} burned out and left the company.	{0} выгорел(а) и ушёл(ла) из компании.
+{0} candidates today. New ones every day at {1}:00.	{0} кандидатов сегодня. Новые каждый день в {1}:00.
+{0} drank an energy drink. Fatigue 0%.	{0} выпил(а) энергетик. Усталость 0%.
+{0} employees	Сотрудников: {0}
+{0} finished the mission and flew away.	{0} выполнил миссию и улетел.
+{0} flew in! Any job, any skill, x{1} speed.	{0} прилетел! Любая работа, любые навыки, скорость x{1}.
+{0} got a promotion: {1}	{0} получил(а) повышение: {1}
+{0} h a day. A normal shift is {1} h, longer shifts tire people out.	{0} ч в день. Нормальная смена {1} ч, длинные смены утомляют.
+{0} h a week	{0} ч в неделю
+{0} h left, {1}{2}	{0} ч, {1}{2}
+{0} is back from the client, rested. Fatigue -{1}%	{0} вернулся(лась) от клиента отдохнувшим(ей). Усталость -{1}%
+{0} is back from the client, tired. Fatigue +{1}%	{0} вернулся(лась) от клиента уставшим(ей). Усталость +{1}%
+{0} is broken and earns nothing! Fix it in My Projects	{0} сломан и ничего не приносит! Почините его в «Моих проектах»
+{0} is exhausted and may quit soon. Pay a bonus!	{0} вымотан(а) и может скоро уйти. Выплатите премию!
+{0} is fixed and earning again	{0} починен и снова приносит доход
+{0} is healthy and back to work.	{0} здоров(а) и вернулся(лась) к работе.
+{0} is out with {1} for {2} h and will not work.	{0} выбыл(а) из-за {1} на {2} ч и не будет работать.
+{0} moved	{0}: перенесена
+{0} on loan	{0} в аренду
+{0} unpaid bills cut the power: the team stays home until you pay.	Не оплачено счетов: {0} — свет отключат, команда останется дома, пока вы не заплатите.
+{0} unpaid bills.\nThe team stays home.	Не оплачено счетов: {0}.\nКоманда сидит дома.
+{0} work days. Each day off restores {1}% fatigue for the whole team.	Рабочих дней: {0}. Каждый выходной снимает {1}% усталости всей команде.
+{0} yrs	{0} г.
+{0}! Reward {1} and {2} gold.	{0}! Награда {1} и {2} золота.
+{0}, max grade	{0}, максимальный грейд
+{0}, {1} h left	{0}, осталось {1} ч
+{0} accidentally dropped the database. Backups are old.	{0} случайно удалил(а) базу данных. Бэкапы старые.
+{0} cracked the nastiest bug of the order.	{0} победил(а) самый мерзкий баг заказа.
+{0} found a ready component in an old project.	{0} нашёл(ла) готовый компонент в старом проекте.
+{0} found an open-source library that does half the job.	{0} нашёл(ла) open-source библиотеку, которая делает половину работы.
+{0} found out the backups never worked.	{0} выяснил(а), что бэкапы никогда не работали.
+{0} is in a deep flow state. Nothing can stop them now.	{0} в глубоком потоке. Теперь его не остановить.
+{0} left test servers running all week.	{0} оставил(а) тестовые серверы включёнными на всю неделю.
+{0} paired with a teammate and everything clicked.	{0} сел(а) в пару с коллегой, и всё сложилось.
+{0} pushed to the wrong branch and had to roll back.	{0} запушил(а) не в ту ветку, пришлось откатывать.
+{0} refactored the core. Everything is easier now.	{0} отрефакторил(а) ядро. Теперь всё проще.
+{0} set up automatic builds and tests.	{0} настроил(а) автоматические сборки и тесты.
+{0} shipped a bug and the client noticed.	{0} выкатил(а) баг, и клиент заметил.
+{0} spent hours untangling a huge merge conflict.	{0} часами распутывал(а) огромный merge-конфликт.
+{0} wrote code nobody understands, even them.	{0} написал(а) код, который никто не понимает, даже автор.
+{0}'s laptop died and took yesterday's work with it.	У {0} умер ноутбук и забрал с собой вчерашнюю работу.
+{0}: {1}	{0}: {1}
+boost	ускорение
+slowed	замедление
+Computer died	Умер компьютер
+A computer burned out with a puff of smoke. The desk is gone.	Компьютер сгорел в облачке дыма. Стола больше нет.
+Coffee disaster	Кофейная катастрофа
+The coffee machine exploded. The team is in shock.	Кофемашина взорвалась. Команда в шоке.
+Printer jam	Принтер зажевало
+The printer jammed for the last time.	Принтер зажевало в последний раз.
+Every day the same: someone else's office, someone else's rules and a boss who is never happy.	Каждый день одно и то же: чужой офис, чужие правила и начальник, который вечно недоволен.
+One night you decided: enough working for someone else!	Однажды ночью вы решили: хватит работать на дядю!
+You took the piggy bank you had been filling for years...	Вы взяли копилку, которую копили годами...
+...and counted every coin. Exactly $1,200 to start a dream.	...и пересчитали каждую монету. Ровно $1 200 на мечту.
+You rented an old garage. Time to build your own IT company!	Вы сняли старый гараж. Пора строить свою IT-компанию!
+SKIP	ПРОПУСТИТЬ
+Tap to continue	Нажмите, чтобы продолжить
+WHAT IS YOUR NAME, BOSS?	КАК ВАС ЗОВУТ, БОСС?
+NAME YOUR COMPANY	НАЗОВИТЕ КОМПАНИЮ
+This is how your team will call you.	Так вас будет называть команда.
+It will shine on the sign above the garage.	Оно засияет на вывеске над гаражом.
+NEXT	ДАЛЕЕ
+START	НАЧАТЬ
+Please type a name.	Введите название.
+TAP AGAIN TO SKIP	ЕЩЁ РАЗ — ПРОПУСТИТЬ
+SKIP TUTORIAL	ПРОПУСТИТЬ ОБУЧЕНИЕ
+LET'S GO!	ВПЕРЁД!
+First client	Первый клиент
+A neighbor wants a tiny page for his shop. A perfect first job for a new team.	Сосед хочет маленькую страницу для своего магазина. Идеальная первая работа для новой команды.
+Welcome to your garage, boss! I will show you how to run the company. First, let's make a workplace for your future team.	Добро пожаловать в ваш гараж, босс! Я покажу, как управлять компанией. Сначала сделаем рабочее место для будущей команды.
+Tap the build button to arrange the office. I put a free desk and a chair into your storage.	Нажмите кнопку строительства, чтобы обустроить офис. Я положил на склад бесплатные стол и кресло.
+Tap the desk in the bar below. It appears in the room, and you can drag it to any spot.	Нажмите на стол на панели внизу. Он появится в комнате, его можно перетащить в любое место.
+Now tap the chair and put it right next to the desk. A desk with a chair is a workplace.	Теперь нажмите на кресло и поставьте его вплотную к столу. Стол с креслом — это рабочее место.
+Great! Tap the build button again to finish building.	Отлично! Нажмите кнопку строительства ещё раз, чтобы закончить.
+Time to hire your first employee. Open the Hire tab.	Пора нанять первого сотрудника. Откройте вкладку «Найм».
+Pick a candidate. Interns and juniors are cheap and a good start. Tap HIRE.	Выберите кандидата. Стажёры и джуны дешёвые — отличный старт. Нажмите НАНЯТЬ.
+Your first employee is here! Close the window with the cross in the corner.	Первый сотрудник у вас! Закройте окно крестиком в углу.
+Let's earn some money. Open the Work tab.	Давайте заработаем. Откройте вкладку «Работа».
+These are client orders. I added an easy one for your new employee. Tap TAKE.	Это заказы клиентов. Я добавил лёгкий заказ для нового сотрудника. Нажмите ВЗЯТЬ.
+Done! Close the window and watch your team at work.	Готово! Закройте окно и посмотрите, как работает команда.
+People work only in work hours, 9:00 to 18:00. The bar above a head is fatigue: tired people work slower and may quit. Pay bonuses in the Team tab.	Люди работают только в рабочие часы, с 9:00 до 18:00. Полоска над головой — усталость: уставшие работают медленнее и могут уволиться. Платите премии во вкладке «Команда».
+Wait for the order to finish. If you are in a hurry, tap +1 H on the order in the Work tab: it speeds work up for gold.	Дождитесь выполнения заказа. Если спешите, нажмите +1 H на заказе во вкладке «Работа»: это ускоряет работу за золото.
+Your first order is done! Next: Tasks give rewards, the inbox has bills to pay, and the Company tab sets work hours. Good luck, boss!	Первый заказ выполнен! Дальше: задания дают награды, во входящих приходят счета, а во вкладке «Компания» настраивается график. Удачи, босс!
+CLOSED	ЗАКРЫТО
+Welcome to your garage, boss! I will show you how to run the company. Time is frozen while we learn, so take your time.	Добро пожаловать в ваш гараж, босс! Я покажу, как управлять компанией. Пока мы учимся, время стоит, так что не спешите.
+First you need furniture. Open the Shop.	Сначала нужна мебель. Откройте магазин.
+Pick the Computer desk in the list and tap BUY.	Выберите в списке «Компьютерный стол» и нажмите КУПИТЬ.
+Now a chair: open the CHAIRS filter, pick the Office chair and tap BUY.	Теперь кресло: откройте фильтр КРЕСЛА, выберите «Офисное кресло» и нажмите КУПИТЬ.
+Your purchases wait in storage. Close the shop with the cross.	Покупки ждут на складе. Закройте магазин крестиком.
+Tap the build button to arrange the office.	Нажмите кнопку строительства, чтобы обустроить офис.
+Any item can be turned. Tap the desk in the room to select it, then tap the round arrow above it.	Любой предмет можно поворачивать. Нажмите на стол в комнате, чтобы выбрать его, затем нажмите круглую стрелку над ним.
+Now tap the chair in the bar and put it right next to the desk. A desk with a chair is a workplace.	Теперь нажмите на кресло на панели и поставьте его вплотную к столу. Стол с креслом — это рабочее место.
+Every morning a bill for electricity and water comes to your inbox. The first one is already here: open the inbox.	Каждое утро во входящие приходит счёт за свет и воду. Первый уже здесь: откройте входящие.
+Open BILLS and tap PAY. Three unpaid bills and the power goes out: nobody can work.	Откройте СЧЕТА и нажмите ПЛАТИТЬ. Три неоплаченных счёта — и свет отключат: никто не сможет работать.
+Paid! Close the inbox.	Оплачено! Закройте входящие.
+This is office management. Open the Company tab.	Это управление офисом. Откройте вкладку «Компания».
+Here you set the company name, work hours and days, snacks, work style and learning time. Long hours tire the team faster, days off let them rest.	Здесь задаются название компании, рабочие часы и дни, еда, стиль работы и время на обучение. Долгие часы утомляют команду быстрее, выходные дают отдохнуть.
+Close the window and let's get the first client.	Закройте окно, и возьмём первого клиента.
+Open the Work tab.	Откройте вкладку «Работа».
+These are client orders. I added an easy one for your new employee. Tap TAKE, and the training is over!	Это заказы клиентов. Я добавил лёгкий заказ для нового сотрудника. Нажмите ВЗЯТЬ — и обучение закончено!
+Training complete! Your team is on the job. Check Tasks for rewards and keep an eye on fatigue.	Обучение пройдено! Команда за работой. Загляните в «Задания» за наградами и следите за усталостью.
+Your first employee is here! Let's give them work right away. Close the window.	Первый сотрудник у вас! Сразу дадим ему работу. Закройте окно.
+These are client orders. I added an easy one for your new employee. Tap TAKE.	Это заказы клиентов. Я добавил лёгкий заказ для нового сотрудника. Нажмите ВЗЯТЬ.
+The order is in progress and time runs again! People work from 9:00 to 18:00. The bar above a head is fatigue: tired people work slower. Close the window.	Заказ в работе, и время снова идёт! Люди работают с 9:00 до 18:00. Полоска над головой — усталость: уставшие работают медленнее. Закройте окно.
+That's all you need to know. Close the window and collect your reward!	Это всё, что нужно знать. Закройте окно и заберите награду!
+TRAINING COMPLETE!	ОБУЧЕНИЕ ПРОЙДЕНО!
+Training complete	Обучение пройдено
+You know the basics now. The company is yours, boss!	Теперь вы знаете основы. Компания ваша, босс!
+Here you set the company name, work hours and work days. Long hours tire the team faster, days off let them rest.	Здесь задаются название компании, рабочие часы и рабочие дни. Долгие часы утомляют команду быстрее, выходные дают отдохнуть.
+Profile	Профиль
+YOUR NAME	ВАШЕ ИМЯ
+YOUR AVATAR	ВАШ АВАТАР
+Shown next to your avatar in the top bar.	Показывается рядом с аватаром в верхней панели.
+{0} gold	{0} золота
+VIP client	VIP-клиент
+Urgent	Срочно
+Deadline missed	Дедлайн сорван
+Deadline in {0} h	До дедлайна {0} ч
+VIP client: pays 50% more and gives double reputation.	VIP-клиент: платит на 50% больше и даёт двойную репутацию.
+Urgent: pays 35% more, but finish within {0} work hours or lose 40% of the reward.	Срочно: платят на 35% больше, но успейте за {0} рабочих ч, иначе потеряете 40% награды.
+{0}: the deadline is missed. The client pays only {1}.	{0}: дедлайн сорван. Клиент заплатит только {1}.
+Wedding invitation site	Свадебный сайт-приглашение
+A young couple wants a cute site with their story, a map and an RSVP form.	Молодая пара хочет милый сайт с их историей, картой и формой ответа гостей.
+Pet shelter catalog	Каталог приюта для животных
+An animal shelter needs a site where people can find and adopt pets.	Приюту нужен сайт, где люди смогут найти и забрать питомца.
+Crypto price bot	Бот курсов криптовалют
+A trader wants a bot that posts price alerts to a chat every minute.	Трейдер хочет бота, который каждую минуту присылает в чат уведомления о ценах.
+Smart farm dashboard	Панель умной фермы
+A farm wants a dashboard that shows sensors in greenhouses and waters plants remotely.	Ферма хочет панель с датчиками теплиц и удалённым поливом растений.
+Museum AR tour	AR-экскурсия по музею
+A city museum wants a phone tour where paintings come alive on screen.	Городской музей хочет экскурсию в телефоне, где картины оживают на экране.
+Black Friday readiness	Подготовка к Чёрной пятнице
+A shop expects ten times more buyers on sale day. Make sure nothing falls.	Магазин ждёт в день распродажи в десять раз больше покупателей. Проследите, чтобы ничего не упало.
+Lost database rescue	Спасение потерянной базы
+The client deleted a table by mistake. Restore what you can from backups.	Клиент по ошибке удалил таблицу. Восстановите из бэкапов всё, что получится.
+Email deliverability fix	Письма попадают в спам
+The client's newsletters land in spam. Find out why and fix it.	Рассылки клиента попадают в спам. Выясните почему и исправьте.
+Bank app incident	Сбой в банковском приложении
+A small bank's app shows wrong balances. Fix it fast and calmly.	Приложение небольшого банка показывает неверные балансы. Исправьте быстро и спокойно.
+Accessibility pass	Доступность для всех
+Make a city services site usable for people with screen readers.	Сделайте сайт городских услуг удобным для людей с экранными дикторами.
+Offline mode	Офлайн-режим
+Teach a field app to work without internet and sync later.	Научите полевое приложение работать без интернета и синхронизироваться позже.
+Old code cleanup	Расчистка старого кода
+A ten-year-old project scares every developer. Untangle the worst parts.	Десятилетний проект пугает любого разработчика. Распутайте самые страшные места.
+AI support chat	ИИ-чат поддержки
+Add a smart chat assistant to a client's support page.	Добавьте умного чат-помощника на страницу поддержки клиента.
+Restaurant map listing	Ресторан на картах
+Put a family restaurant on every map app with photos and reviews.	Разместите семейный ресторан во всех картах с фото и отзывами.
+Competitor research	Анализ конкурентов
+Find out how rivals get their traffic and write a plan to beat them.	Выясните, откуда конкуренты берут трафик, и напишите план, как их обойти.
+Video channel growth	Рост видеоканала
+Optimize titles, tags and previews of a cooking video channel.	Оптимизируйте названия, теги и обложки кулинарного видеоканала.
+International launch	Выход на зарубежные рынки
+Prepare a shop for search in five new countries: languages, pages and speed.	Подготовьте магазин к поиску в пяти новых странах: языки, страницы и скорость.
+Star client	Звёздный клиент
+Finish an order for a VIP client.	Выполните заказ VIP-клиента.
+Just in time	Точно в срок
+Finish an urgent order before the deadline.	Выполните срочный заказ до дедлайна.
+Serious business	Серьёзный бизнес
+Finish an order of difficulty 3 or higher.	Выполните заказ сложности 3 или выше.
+Full stack studio	Студия полного цикла
+Have every specialty in the team: frontend, backend, design, QA, DevOps, game dev, SEO and management.	Соберите в команде все специальности: фронтенд, бэкенд, дизайн, QA, DevOps, геймдев, SEO и менеджмент.
+Premium studio	Премиум-студия
+Finish 5 orders for VIP clients.	Выполните 5 заказов VIP-клиентов.
+Deadline masters	Мастера дедлайнов
+Finish 5 urgent orders before the deadline.	Выполните 5 срочных заказов до дедлайна.
+Heavy lifting	Тяжёлая работа
+Finish 10 orders of difficulty 3 or higher.	Выполните 10 заказов сложности 3 или выше.
+Big team	Большая команда
+Have 15 employees.	Наберите 15 сотрудников.
+Product empire	Империя продуктов
+Release 10 projects.	Выпустите 10 проектов.
+Own operating system	Своя операционная система
+Release the Operating system project.	Выпустите проект «Операционная система».
+Millionaire	Миллионер
+Earn $1,000,000 in total.	Заработайте $1 000 000 всего.
+1 gold = {0}. The rate grows with company level.	1 золото = {0}. Курс растёт с уровнем компании.
+~{0} h	~{0} ч
+~{0} h of work	~{0} ч работы
+Next: {0}/h	Дальше: {0}/ч
+UPGRADE	УЛУЧШИТЬ
+Upgrading to v{0}	Улучшение до v{0}
+Upgrade {0}	Улучшение: {0}
+A new version with more features. Income grows when it is done.	Новая версия с новыми функциями. Когда будет готова, доход вырастет.
+{0} is upgraded to v{1}. Income {2}/h.	{0} обновлён до v{1}. Доход {2}/ч.
+New version	Новая версия
+Upgrade a released project in My projects.	Улучшите выпущенный проект в «Моих проектах».
+Sold for {0}	Продано за {0}
+Tap again to sell for {0}	Нажмите ещё раз, чтобы продать за {0}
+-{0} salaries	-{0} зарплаты
+Salaries paid: {0}.	Выплачены зарплаты: {0}.
+SICK: {0} H LEFT	БОЛЕЕТ: ЕЩЁ {0} Ч
+SICK {0} H	БОЛЕН {0} Ч
+Agile coaching	Наладить процессы
+A chaotic startup asks for a manager to set up sprints, boards and calm meetings.	Хаотичный стартап просит менеджера наладить спринты, доски задач и спокойные созвоны.
+Project rescue plan	План спасения проекта
+A client's project is months late. Audit it and write a realistic rescue plan.	Проект клиента опаздывает на месяцы. Проведите аудит и напишите реальный план спасения.
+Client referral	Рекомендация клиента
+The client told a friend about your studio.	Клиент рассказал о вашей студии другу.
+Five-star review	Отзыв на пять звёзд
+The client left a glowing review and a small bonus.	Клиент оставил восторженный отзыв и небольшой бонус.
+Lucky answer	Удачный ответ
+{0} found the exact answer on a forum in five minutes.	{0} за пять минут нашёл(ла) точный ответ на форуме.
+Fresh coffee	Свежий кофе
+Someone brought great coffee. {0} works like a machine.	Кто-то принёс отличный кофе. {0} работает как машина.
+Mentor tip	Совет наставника
+An old friend gave {0} a clever trick for this task.	{0} получил(а) от старого друга хитрый приём для этой задачи.
+Internet outage	Пропал интернет
+The office internet went down. Everyone stares at the router.	В офисе пропал интернет. Все смотрят на роутер.
+Endless meetings	Бесконечные созвоны
+The client called three meetings in a row.	Клиент устроил три созвона подряд.
+New colors please	Другие цвета, пожалуйста
+The client wants everything in a different color.	Клиент хочет всё в другом цвете.
+Viral teaser	Вирусный тизер
+A short teaser of the project went viral.	Короткий тизер проекта стал вирусным.
+Open-source helpers	Помощь опенсорса
+Volunteers sent several useful patches.	Волонтёры прислали несколько полезных патчей.
+Startup grant	Грант для стартапа
+The city gave the project a small startup grant.	Город выдал проекту небольшой грант.
+Conference talk	Доклад на конференции
+{0} talked about the project at a conference.	{0} рассказал(а) о проекте на конференции.
+Dependency broke	Сломалась зависимость
+A library update broke the build. {0} is fixing it.	Обновление библиотеки сломало сборку. {0} чинит.
+Big argument	Большой спор
+The team argued about tabs and spaces for half a day.	Команда полдня спорила о табах и пробелах.
+Noisy neighbors	Шумные соседи
+The neighbors started a renovation. Team fatigue +6%.	Соседи затеяли ремонт. Усталость команды +6%.
+Office leak	Протечка в офисе
+A pipe burst above the office. The plumber was not cheap.	Над офисом прорвало трубу. Сантехник обошёлся недёшево.
+Parking ticket	Штраф за парковку
+The delivery van got a parking ticket. Somebody has to pay.	Фургон доставки получил штраф за парковку. Кто-то должен заплатить.
+Team lunch	Командный обед
+The team had a long lunch together. Team fatigue -8%.	Команда долго обедала вместе. Усталость команды -8%.
+Fresh flowers	Свежие цветы
+Someone brought flowers. The office smells great. Team fatigue -5%.	Кто-то принёс цветы. В офисе чудесно пахнет. Усталость команды -5%.
+Online course	Онлайн-курс
+The team watched a great online course. Experience +4 for everyone.	Команда посмотрела отличный онлайн-курс. Опыт +4 каждому.
+Referral bonus	Бонус за рекомендацию
+An old client recommended you and sent a referral bonus.	Старый клиент порекомендовал вас и прислал бонус.
+Startup award	Премия для стартапов
+Your studio won a small local startup award.	Ваша студия выиграла небольшую местную премию для стартапов.
+Lucky lottery	Лотерея
+The team chipped in for a lottery ticket and won a little.	Команда скинулась на лотерейный билет и немного выиграла.
+Blog mention	Упоминание в блоге
+A tech blog mentioned your studio. Reputation +2.	Технический блог упомянул вашу студию. Репутация +2.
+Free staff needed: 	Нужны свободные: 
+Stock market	Биржа
+PORTFOLIO {0}	ПОРТФЕЛЬ {0}
+Invested {0} of {1}. The limit grows with company level. Fee 1%.	Вложено {0} из {1}. Лимит растёт с уровнем компании. Комиссия 1%.
+{0} in 2 min	{0} за 2 мин
+You have no shares of this company.	У вас нет акций этой компании.
+You own {0} shares, bought at {1} on average.	У вас {0} акций, средняя цена покупки {1}.
+Worth {0}	Стоят {0}
+BUY	КУПИТЬ
+SELL	ПРОДАТЬ
+MAX {0}	МАКС {0}
+ALL {0}	ВСЕ {0}
+Investment limit reached. Grow the company to invest more.	Лимит вложений исчерпан. Развивайте компанию, чтобы вкладывать больше.
+Not enough money.	Не хватает денег.
+Bought {0} shares for {1}	Куплено {0} акций за {1}
+Sold {0} shares for {1}	Продано {0} акций за {1}
+{0} shares jump after great news!	Акции {0} взлетели после отличных новостей!
+{0} shares crash after bad news!	Акции {0} рухнули после плохих новостей!
+Small investor	Маленький инвестор
+Buy or sell shares on the stock market.	Купите или продайте акции на бирже.
+Lucky trader	Удачливый трейдер
+Earn $1,000 of profit on the stock market.	Заработайте $1 000 прибыли на бирже.
+Wolf of Pocket Street	Волк с Карманной улицы
+Earn $10,000 of profit on the stock market.	Заработайте $10 000 прибыли на бирже.
+Tech	Технологии
+Games	Игры
+Food	Еда
+Energy	Энергетика
+Space	Космос
+Finance	Финансы
+Retail	Торговля
+Transport	Транспорт
+Health	Здоровье
+Media	Медиа
+Makes cozy pixel games about pickled vegetables.	Делает уютные пиксельные игры про солёные огурцы.
+Claims its pies are baked by a quantum computer.	Утверждает, что её пироги печёт квантовый компьютер.
+Cloud hosting that never needs watering.	Облачный хостинг, который не нужно поливать.
+Laptops shaped like bananas. Weirdly popular.	Ноутбуки в форме бананов. Странно, но популярны.
+Cheap rockets. Most of them land in one piece.	Дешёвые ракеты. Большинство приземляются целыми.
+Instant noodles for astronauts and students.	Лапша быстрого приготовления для космонавтов и студентов.
+Mattresses so soft that buyers forget to pay.	Матрасы настолько мягкие, что покупатели забывают заплатить.
+Delivery service. Slow start, fast finish.	Служба доставки. Медленный старт, быстрый финиш.
+Turns lava lamps into a power plant.	Превращает лава-лампы в электростанцию.
+Office software with a goat as the mascot.	Офисные программы с козлом на логотипе.
+Chips that taste like rain. Nobody knows how.	Чипсы со вкусом дождя. Никто не знает, как так.
+A streaming service for glowing sea documentaries.	Стриминг светящихся фильмов про море.
+Waffles with a monthly subscription.	Вафли по ежемесячной подписке.
+A bank for people who love the cold.	Банк для тех, кто любит холод.
+Solar panels that slowly crawl after the sun.	Солнечные панели, которые медленно ползут за солнцем.
+Wheels, snacks and tiny hats for hamsters.	Колёса, лакомства и крошечные шляпы для хомяков.
+Drones that draw pictures in the sky.	Дроны, которые рисуют картины в небе.
+Bubble tea in every corner of the city.	Бабл-ти на каждом углу города.
+Watches your servers at night.	Сторожит ваши серверы по ночам.
+Soda with very loud bubbles.	Газировка с очень громкими пузырьками.
+Wants to grow carrots on Mars.	Хочет выращивать морковь на Марсе.
+Laser printers with a stubborn attitude.	Лазерные принтеры с упрямым характером.
+A tiny airline with origami seats.	Крошечная авиакомпания с креслами-оригами.
+Vitamins that taste like a vacation.	Витамины со вкусом отпуска.
+Geothermal power with a fancy logo.	Геотермальная энергия с модным логотипом.
+Farming robots that talk to plants.	Роботы-фермеры, которые разговаривают с растениями.
+Pocket wind turbines for balconies.	Карманные ветряки для балконов.
+Very tall gummy candies.	Очень высокие жевательные конфеты.
+Fancy restaurants for fancy people.	Пафосные рестораны для пафосных людей.
+Stores your data in many small nuts.	Хранит ваши данные во множестве маленьких орешков.
+Makes snowy adventure games.	Делает снежные приключенческие игры.
+A toaster that makes toast in one second.	Тостер, который жарит тост за секунду.
+A game where the bugs are features.	Игра, где баги — это фичи.
+Savings accounts as sweet as honey.	Сберегательные счета, сладкие как мёд.
+Soft electric scooters for the whole city.	Мягкие электросамокаты для всего города.
+Yoga studios with striped mats.	Студии йоги с полосатыми ковриками.
+Muffins with extra protein for coders.	Маффины с белком для программистов.
+Satellites that hold hands in orbit.	Спутники, которые держатся за руки на орбите.
+A pink cloud storage for photos.	Розовое облачное хранилище для фото.
+Hides your traffic in the tall grass.	Прячет ваш трафик в высокой траве.
+Healthy food delivery for brave eaters.	Доставка полезной еды для смелых едоков.
+Wind-up robots for grown-up kids.	Заводные роботы для взрослых детей.
+An investment fund. Totally not a pyramid.	Инвестиционный фонд. Точно не пирамида.
+News about the ocean, told by whales.	Новости об океане, которые рассказывают киты.
+Socks with constellations. Never lost in pairs.	Носки с созвездиями. Никогда не теряются парами.
+Headphones with a very long memory.	Наушники с очень долгой памятью.
+Space tourism with snacks included.	Космический туризм с закусками в комплекте.
+An online lottery with sour odds.	Онлайн-лотерея с кислыми шансами.
+Mail delivered by friendly birds and trucks.	Почта, которую доставляют дружелюбные птицы и грузовики.
+A small reactor shaped like an avocado.	Маленький реактор в форме авокадо.
+BANKRUPTCY!	БАНКРОТСТВО!
+Salaries pushed the company {0} into debt. The limit is {1}. The office is frozen until you decide.	Из-за зарплат компания ушла в минус на {0}. Допустимый минус — {1}. Офис заморожен, пока вы не решите.
+PAY THE DEBT  {0}	ПОГАСИТЬ ДОЛГ  {0}
+GET GOLD  ({0} needed)	КУПИТЬ ЗОЛОТО  (нужно {0})
+START OVER	НАЧАТЬ ЗАНОВО
+TAP AGAIN TO START OVER	НАЖМИТЕ ЕЩЁ РАЗ, ЧТОБЫ НАЧАТЬ ЗАНОВО
+Not enough money for salaries! The company owes {0}. Over {1} of debt means bankruptcy.	Не хватило денег на зарплаты! Долг компании {0}. Долг больше {1} — банкротство.
+The debt is paid with gold. The company is saved!	Долг погашен золотом. Компания спасена!
+COLLECTION	КОЛЛЕКЦИЯ
+Collection: {0} of {1}, worth {2}. Rare things for a rich boss.	Коллекция: {0} из {1}, стоимость {2}. Редкие вещи для богатого босса.
+IN YOUR COLLECTION	В ВАШЕЙ КОЛЛЕКЦИИ
+Reputation +{0}	Репутация +{0}
+OWNED	КУПЛЕНО
+{0} joined your collection. Reputation +{1}.	{0} теперь в вашей коллекции. Репутация +{1}.
+Treasure hunter	Охотник за сокровищами
+Buy your first valuable item in Shop > Collection.	Купите первую ценную вещь в «Магазин → Коллекция».
+Collector	Коллекционер
+Own 5 valuable items.	Соберите 5 ценных вещей.
+Living legend	Живая легенда
+Own all 20 valuable items.	Соберите все 20 ценных вещей.
+Golden keyboard	Золотая клавиатура
+Every key is real gold. Typing is slow, but it shines.	Каждая клавиша из настоящего золота. Печатать медленно, зато блестит.
+Vintage computer	Винтажный компьютер
+One of the first home computers. Still boots, takes ten minutes.	Один из первых домашних компьютеров. До сих пор включается, за десять минут.
+Signed floppy disk	Дискета с автографом
+A floppy signed by a legendary game designer.	Дискета с автографом легендарного геймдизайнера.
+Startup trophy	Кубок стартапов
+A golden cup from the biggest startup contest.	Золотой кубок самого крупного конкурса стартапов.
+Robot butler	Робот-дворецкий
+Brings coffee to the boss. Sometimes to the wrong boss.	Приносит боссу кофе. Иногда не тому боссу.
+Rare arcade cabinet	Редкий игровой автомат
+Only twelve were ever made. High score is still yours.	Таких сделали всего двенадцать. Рекорд по-прежнему ваш.
+Diamond mouse	Бриллиантовая мышка
+A computer mouse cut from one huge diamond.	Компьютерная мышь из цельного огромного бриллианта.
+Pixel masterpiece	Пиксельный шедевр
+A famous painting made of exactly 4096 pixels.	Знаменитая картина ровно из 4096 пикселей.
+Rock star guitar	Гитара рок-звезды
+Played on stage by a real rock legend.	На ней играла настоящая легенда рока.
+Superbike	Супербайк
+A loud orange bike for the ride to the office.	Громкий оранжевый мотоцикл, чтобы ездить в офис.
+Sports car	Спорткар
+Red, fast and impossible to park near the office.	Красный, быстрый, и его невозможно припарковать у офиса.
+Gold bars	Золотые слитки
+A small pile of gold. Just in case.	Небольшая горка золота. На всякий случай.
+Dinosaur skeleton	Скелет динозавра
+A real fossil for the office lobby.	Настоящая окаменелость для холла офиса.
+Yacht	Яхта
+For team retreats on the open sea.	Для командных выездов в открытое море.
+Helicopter	Вертолёт
+Skip the traffic. Land on the roof.	Никаких пробок. Посадка на крышу.
+Private jet	Частный самолёт
+Fly to any client meeting in the world.	Летайте на встречи с клиентами по всему миру.
+Royal crown	Королевская корона
+Bought at an auction. Fits perfectly.	Куплена на аукционе. Сидит идеально.
+Ticket to space	Билет в космос
+A seat on the next rocket around the Moon.	Место в следующей ракете вокруг Луны.
+Mansion	Особняк
+A huge house with a home office in every room.	Огромный дом с кабинетом в каждой комнате.
+Private island	Свой остров
+Palm trees, sand and the best Wi-Fi in the ocean.	Пальмы, песок и лучший Wi-Fi в океане.
+Tired people work slower and may quit. A bonus cheers the whole team up. Open the Team tab.	Уставшие люди работают медленнее и могут уволиться. Премия поднимает настроение всей команде. Откройте вкладку «Команда».
+Tap PAY BONUS and pick COINS, the small one. It removes some fatigue from everyone.	Нажмите ПРЕМИЯ и выберите МОНЕТЫ — маленькую премию. Она снимает часть усталости у всех.
+The team is happy! Pay bonuses when the fatigue bars turn red. Close the window.	Команда довольна! Платите премии, когда полоски усталости краснеют. Закройте окно.
+Spare money can work too. Open the stock market: the chart icon on the right.	Свободные деньги тоже могут работать. Откройте биржу — иконка с графиком справа.
+Every company here has a live price chart. Buy one share: tap x1 in the BUY row.	У каждой компании здесь живой график цены. Купите одну акцию: нажмите x1 в строке КУПИТЬ.
+You own a share! The gold line on the chart is the price you paid. Sell when the price is above it. Try it now: tap x1 in the SELL row.	У вас есть акция! Золотая линия на графике — цена, по которой вы купили. Продавайте, когда цена выше неё. Попробуйте: нажмите x1 в строке ПРОДАТЬ.
+Buy low, sell high, and remember the 1% fee on every trade. That's all you need to know. Close the window and collect your reward!	Покупайте дёшево, продавайте дорого и помните о комиссии 1% за каждую сделку. Вот и всё, что нужно знать. Закройте окно и заберите награду!
+Close the window.	Закройте окно.
+Lucky case	Кейс удачи
+One ticket = one spin. Ticket price: {0} (grows with company level).	Один билет = одна прокрутка. Цена билета: {0} (растёт с уровнем компании).
+BUY TICKET {0}	КУПИТЬ БИЛЕТ {0}
+SPIN  (tickets: {0})	КРУТИТЬ  (билетов: {0})
+You won: 	Ваш выигрыш: 
+PRIZES AND CHANCES	ПРИЗЫ И ШАНСЫ
+Superhero for 10 minutes	Супергерой на 10 минут
+Energy drink for the whole team	Энергетик всей команде
+Elixir for a random employee	Эликсир случайному сотруднику
+BOOST	БУСТ
+ENERGY	ЭНЕРГИЯ
+ELIXIR	ЭЛИКСИР
+Time booster	Ускоритель времени
+SKIP FOR AD ({0})	ПРОПУСК ЗА РЕКЛАМУ ({0})
+NEW FOR AD ({0})	НОВЫЕ ЗА РЕКЛАМУ ({0})
+AD: -50% TIME	РЕКЛАМА: -50% ВРЕМЕНИ
+WATCH AD: DEBT + {0} (ONCE)	РЕКЛАМА: ДОЛГ + {0} (ОДИН РАЗ)
+x2 FOR AD	x2 ЗА РЕКЛАМУ
+Free {0} for watching an ad!	{0} бесплатно за просмотр рекламы!
+WATCH AD	СМОТРЕТЬ РЕКЛАМУ
+ADVERTISEMENT	РЕКЛАМА
+This is a test ad. A real video will play here.	Это тестовая реклама. Здесь будет настоящий ролик.
+Reward in {0}	Награда через {0}
+CLOSE  X	ЗАКРЫТЬ  X
+A sponsor covered the debt. This rescue works only once!	Спонсор покрыл долг. Такое спасение — только один раз!
+Pocket Pizza: hot slices for hungry coders!	Pocket Pizza: горячие куски для голодных программистов!
+Quantum Pie: pies baked by the future.	Quantum Pie: пироги, испечённые будущим.
+Sleepy Sloth mattresses: sleep like a pro.	Матрасы Sleepy Sloth: спите как профи.
+Fizzy Fox soda: the loudest bubbles in town!	Газировка Fizzy Fox: самые громкие пузырьки в городе!
+Turbo Turtle delivery: slow start, fast finish.	Доставка Turbo Turtle: медленный старт, быстрый финиш.
+Bubble Tea Kingdom: one more cup is never enough.	Bubble Tea Kingdom: ещё одной чашки всегда мало.
+Chance to win back the ticket or more: {0}%	Шанс отбить билет или больше: {0}%
+BOUGHT {0}	КУПЛЕНО {0}
+DONE!	ГОТОВО!
+JACKPOT	ДЖЕКПОТ
+JACKPOT!	ДЖЕКПОТ!
+Grows with every spin. Ticket: {0}	Растёт с каждой прокруткой. Билет: {0}
+BUY AND SPIN {0}	КУПИТЬ И КРУТИТЬ {0}
+LAST SPINS	ПОСЛЕДНИЕ ПРОКРУТКИ
++{0} SPINS	+{0} БИЛЕТА
++{0} FAME	+{0} СЛАВЫ
+{0} free spins	{0} бесплатных билета
++{0} reputation	+{0} репутации
+PROFIT ON {0}	ПРИБЫЛЬ ПО {0}
+LOSS ON {0}	УБЫТОК ПО {0}
+HOW TO PLAY	КАК ИГРАТЬ
+HOW THE STOCK MARKET WORKS	КАК РАБОТАЕТ БИРЖА
+1. Pick a company on the left. Its price changes every second.	1. Выберите компанию слева. Её цена меняется каждую секунду.
+2. Buy when the price is below normal (CHEAP). Prices slowly drift back to normal.	2. Покупайте, когда цена ниже обычной (ДЁШЕВО). Со временем цены возвращаются к обычной.
+3. Wait. The gold line on the chart shows the price you paid.	3. Ждите. Золотая линия на графике — цена, по которой вы купили.
+4. Sell when the price is above the gold line: the difference is your profit.	4. Продавайте, когда цена выше золотой линии: разница — ваша прибыль.
+Each buy and sell takes a 1% fee, so tiny moves do not pay off. News can make prices jump or crash.	Каждая покупка и продажа — комиссия 1%, поэтому мелкие колебания не окупаются. Новости могут резко поднять или обрушить цену.
+Normal price {0}	Обычная цена {0}
+now {0}% above	сейчас на {0}% выше
+now {0}% below	сейчас на {0}% ниже
+Last 15 sec: rising	За 15 сек: растёт
+Last 15 sec: falling	За 15 сек: падает
+Last 15 sec: flat	За 15 сек: без изменений
+Selling everything now gives a profit of {0}.	Если продать всё сейчас — прибыль {0}.
+Selling now means a loss of {0}. You can wait for the price to rise.	Продажа сейчас — убыток {0}. Можно подождать, пока цена вырастет.
+Cheaper than usual: a good moment to buy.	Дешевле обычного: хороший момент купить.
+More expensive than usual: buying now is risky.	Дороже обычного: покупать сейчас рискованно.
+Around the normal price: wait for a dip or buy a little.	Около обычной цены: дождитесь просадки или купите немного.
+CHEAP	ДЁШЕВО
+PRICEY	ДОРОГО
+NORMAL PRICE	ОБЫЧНАЯ ЦЕНА
+BUY (price + 1% fee)	КУПИТЬ (цена + 1% комиссия)
+SELL (price - 1% fee)	ПРОДАТЬ (цена − 1% комиссия)
+BUY {0}  {1}	КУПИТЬ {0}  {1}
+BUY MAX ({0})	КУПИТЬ МАКС. ({0})
+SELL {0}  {1}	ПРОДАТЬ {0}  {1}
+SELL ALL ({0})	ПРОДАТЬ ВСЁ ({0})
+MAX ({0})	МАКС. ({0})
+ALL ({0})	ВСЁ ({0})
+Ticket: {0}	Билет: {0}
+Invested {0} of {1}	Вложено {0} из {1}
